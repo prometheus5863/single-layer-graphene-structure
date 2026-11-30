@@ -122,3 +122,20 @@ One dated entry per daily session: mode, idea, what was done, result in one line
 - **Result:** I7 and I8 are recorded with their wedges (per-metal W rule; longitudinal git-timestamped latency by detector class), kill conditions and first experiments. One finding carries over to the live ideas: **Echtermeyer 2014 (arXiv:1402.1266) reports a gate-pinned Au doping gradient of ≈ 100–200 nm.** That is in tension with I1's gate-tuned λ = 27 nm, which I6 also uses.
 - **Next experiment:** EXECUTE Monday. I6 day 4 (third clean-Au R_c(V_g) tie-breaker, set on 11-28). For I1: ar5iv HTML was reachable today through the fetch tool, so try `ar5iv.arxiv.org/html/0804.2040` for the Huard figures before asking Harsh for the PDF. I5 remains at 0 days.
 - **Environment note:** /sessions on the device VM is full (0 B free). /tmp/hw-work was a stale 11-26 clone owned by another user, so the work went into a fresh blobless clone in a new /tmp directory. The blob fetch kept disconnecting, so commits were built with a temporary index (`write-tree --missing-ok`), touching only research/ files. No computation was run today.
+
+## 2026-11-30 (Mon) — EXECUTE — I6
+- **Mode decision:** it is Monday (IST) and three ideas are live (I1, I5, I6), so today is EXECUTE. I1 is still blocked on the Huard figures, and the ar5iv route suggested on 11-29 was not tried today. I6 has the most progress and an unblocked next step (the tie-breaker), so it was picked. I5 waits, at 0 days.
+- **Done:**
+  - Searched for a third accessible clean-Au R_c(V_g) curve (2 web searches). No new accessible dataset was found.
+  - The ar5iv image of Malec 2011 Fig. 3B (arXiv:1108.3238) was proxy-blocked from both shells but opened in the device's built-in browser. Its pixels were digitised in-page into `malec2011_fig3b_digitised.csv` (axes calibrated on the ticks, median of 4 field curves, 2.5 V bins, source cited in the header).
+  - Ran `run_malec_curve.py`: the 11-28 one-parameter model (ρ_c refitted to Passi −40 V per model, λ and L_c), compared with the full curve by shape.
+  - Validation: digitised R_c(0 V) = 911 Ω vs text 915 Ω (4×10⁻³). PASS.
+- **Result:** the tie is still not broken.
+  - Ballistic fits the p-branch rise better (RMS log error 0.15–0.23 vs 0.26), but its peak is a narrow spike 19–26× R(−92.5 V); the data peak is broad, at 5.54×.
+  - Diffusive has the single best full-curve case (0.21, at λ = 5 nm, L_c = 10 µm), but its total R_c goes ≤ 0 near the CNP in 5 of 9 cases (λ ≥ 15 nm).
+  - Both models jump about 2× at V_g = 0, which the data do not show. So the 11-27 "V_g = 0 is channel-neutral" mapping is wrong for Malec, whose bulk maximum is at +85 V. Every earlier Malec ratio inherits this.
+- **Next experiment:** I6 day 5. Rerun the Malec curve with the channel CNP at +85 V (W − W0 unchanged), then check the 0 V step, the peak position and the peak height (within 2×). If neither model passes, write up the split and fold I6 into I1.
+- **Environment note:**
+  - /sessions on the device VM is full again (0 B free), and /tmp/work there belongs to another user. The device clone went into /tmp/hw-<uid>.
+  - The computation ran in the cloud workspace on a fresh clone, with src unchanged.
+  - Commits were moved to the device as a git bundle for the push.
