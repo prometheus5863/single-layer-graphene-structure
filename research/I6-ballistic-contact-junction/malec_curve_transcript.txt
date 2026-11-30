@@ -1,0 +1,35 @@
+VALIDATION digitisation: R_c(0 V) = 911 Ohm vs text 915 Ohm (rel. err 4.4e-03) -> PASS   [cross-check, not counted: R_c(-92.5 V) = 96.4 Ohm.um vs text 95 at -100 V]
+Data: peak R_c = 3.81 kOhm at V_g = 120.0 V; peak / R_c(-92.5 V) = 5.54; R_c(0)/R_c(-92.5) = 1.32; colour spread at peak 3.56-4.18 kOhm
+
+model | lambda | L_c | rho_c (Ohm.cm^2) | RMS log err (shape) | peak V_g | peak/R(-92.5) (data 5.54) | R(0)/R(-92.5) (data 1.32)
+  ballistic |  5 nm |  0.5 um | 2.401e-06 | 0.373 |  120.0 | 18.98 |  1.44
+  ballistic |  5 nm |  1.0 um | 4.429e-06 | 0.280 |  120.0 | 20.06 |  1.50
+  ballistic |  5 nm | 10.0 um | 1.140e-05 | 0.293 |  120.0 | 25.62 |  1.91
+  ballistic | 15 nm |  0.5 um | 2.401e-06 | 0.379 |  120.0 | 19.00 |  1.68
+  ballistic | 15 nm |  1.0 um | 4.429e-06 | 0.299 |  120.0 | 20.07 |  1.75
+  ballistic | 15 nm | 10.0 um | 1.140e-05 | 0.346 |  120.0 | 25.64 |  2.20
+  ballistic | 27 nm |  0.5 um | 2.401e-06 | 0.388 |  120.0 | 19.00 |  1.85
+  ballistic | 27 nm |  1.0 um | 4.429e-06 | 0.317 |  120.0 | 20.08 |  1.92
+  ballistic | 27 nm | 10.0 um | 1.140e-05 | 0.382 |  120.0 | 25.65 |  2.41
+  diffusive |  5 nm |  0.5 um | 2.628e-06 | 0.550 |  117.5 |  1.78 |  1.03
+  diffusive |  5 nm |  1.0 um | 4.881e-06 | 0.416 |  120.0 |  2.36 |  1.07
+  diffusive |  5 nm | 10.0 um | 1.347e-05 | 0.210 |  120.0 |  4.63 |  1.40
+  diffusive | 15 nm |  0.5 um | 2.948e-06 | inf |    7.5 |  2.02 |  0.97  ** R_c <= 0 in 2 bins (V_g -5...-2 V): unphysical, err = inf
+  diffusive | 15 nm |  1.0 um | 5.518e-06 | inf |  117.5 |  2.29 |  1.01  ** R_c <= 0 in 2 bins (V_g -5...-2 V): unphysical, err = inf
+  diffusive | 15 nm | 10.0 um | 1.668e-05 | 0.616 |  117.5 |  4.68 |  1.35
+  diffusive | 27 nm |  0.5 um | 3.322e-06 | inf |    7.5 |  2.48 |  0.92  ** R_c <= 0 in 4 bins (V_g -10...-2 V): unphysical, err = inf
+  diffusive | 27 nm |  1.0 um | 6.265e-06 | inf |    7.5 |  2.55 |  0.96  ** R_c <= 0 in 4 bins (V_g -10...-2 V): unphysical, err = inf
+  diffusive | 27 nm | 10.0 um | 2.084e-05 | inf |  117.5 |  4.73 |  1.29  ** R_c <= 0 in 4 bins (V_g -10...-2 V): unphysical, err = inf
+
+Verdict per lambda (best and worst over L_c):
+  lambda =  5 nm: ballistic 0.280-0.373 | diffusive 0.210-0.550 -> OVERLAP closer
+  lambda = 15 nm: ballistic 0.299-0.379 | diffusive 0.616-inf -> BALLISTIC closer
+  lambda = 27 nm: ballistic 0.317-0.388 | diffusive inf-inf -> BALLISTIC closer
+
+Branch-resolved RMS log error at L_c = 1 um: V_g <= 85 V | V_g > 85 V
+  ballistic lambda =  5 nm: 0.152 | 0.527
+  ballistic lambda = 15 nm: 0.196 | 0.523
+  ballistic lambda = 27 nm: 0.232 | 0.520
+  diffusive lambda =  5 nm: 0.261 | 0.743
+  diffusive lambda = 15 nm: R_c <= 0 in some bins (see above)
+  diffusive lambda = 27 nm: R_c <= 0 in some bins (see above)
