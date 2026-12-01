@@ -139,3 +139,18 @@ One dated entry per daily session: mode, idea, what was done, result in one line
   - /sessions on the device VM is full again (0 B free), and /tmp/work there belongs to another user. The device clone went into /tmp/hw-<uid>.
   - The computation ran in the cloud workspace on a fresh clone, with src unchanged.
   - Commits were moved to the device as a git bundle for the push.
+
+## 2026-12-01 (Tue) — EXECUTE — I6
+- **Mode decision:** it is Tuesday (IST) and three ideas are live (I1, I5, I6), so today is EXECUTE. I6 has the most progress and an unblocked next step (set on 11-30), so it was picked. I1 is still waiting on the Huard figures, and I5 is at 0 days.
+- **Done:** ran `run_malec_cnp85.py`. It is the 11-30 model with Malec's gate re-zeroed at the measured gap-channel CNP, so n_g = C_g(V_g − 85 V)/e, with W − W0 unchanged. The sweep was extended to +400 V to locate the model's contact peak.
+  - Validation: with V0 = 0 the code reproduces all 18 rows of the 11-30 results (worst deviation 2.8e-6). PASS.
+- **Result:** the 0 V step is gone, but the model contact peak moves from 120 V to 205 V.
+  - 0/9 cases per model get the 120 V peak within 2×.
+  - Ballistic has the best shape so far (RMS 0.238 at λ = 27 nm, L_c = 10 µm).
+  - Diffusive gives R_c ≤ 0 near the CNP in 5/9 cases.
+  - The peak failure is in the shared calibration DV_AU = −0.59 eV. The correct zero needs ≈ −0.17 eV.
+  - By the 11-30 rule, **I6 is folded into I1 and parked.** The kill condition was not hit.
+- **Next experiment:** I1, now unblocked. Recalibrate DV on Malec's +85 V zero (n_c = 0 at n_g = +2.71e12 cm⁻²) and rerun the Malec shape with both junction terms. Then check that DV against Passi's 2.64 and against I2's W − W0. Live ideas are now I1 and I5 (2), so Wednesday is EXECUTE.
+- **Environment note:**
+  - /sessions on the device VM is full again (0 B free, other sessions' data), so the device clone went into /tmp/hv-work.
+  - The device has no scipy, so the computation ran in the cloud workspace on a fresh clone, with src unchanged.
