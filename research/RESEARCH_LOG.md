@@ -154,3 +154,11 @@ One dated entry per daily session: mode, idea, what was done, result in one line
 - **Environment note:**
   - /sessions on the device VM is full again (0 B free, other sessions' data), so the device clone went into /tmp/hv-work.
   - The device has no scipy, so the computation ran in the cloud workspace on a fresh clone, with src unchanged.
+
+## 2026-12-02 (Wed) — EXECUTE — I1
+- **Mode decision:** it is Wednesday (IST) and two ideas are live (I1, I5), so today is EXECUTE. I1 has the most progress and an unblocked next step (set on 12-01 when I6 was folded in), so it was picked. I5 waits, at 0 days.
+- **Done:** ran `run_malec_dv_recal.py` (I1 experiment 8). This is the 12-01 Malec model (CNP at +85 V, ρ_c refitted to Passi −40 V) with the Au contact step re-chosen so the contact edge is neutral at the measured 120 V peak: DV* = −e n_g*/C_I = −0.172 eV (was −0.59). The exactly neutral contact bin diverges in the ballistic model, so bins with |n_c| < n_puddle are averaged over n_c = ±n_puddle, as the channel CNP already was.
+  - Validation: closed-form DV* vs the numerical root of the edge equation, |diff| 2.2e-7 eV, below the solver resolution of 2.3e-6 eV. PASS.
+- **Result:** the 0.59 eV was a gate-zero artefact. The recalibrated W − W0 = 0.17 eV matches the DFT Au(111) value of 0.14 eV (1.23×). Best Malec shape RMS is 0.145 (ballistic) and 0.152 (diffusive), down from 0.238 and 0.396. Peak height is within 2× in 12/18 cases, and diffusive R_c ≤ 0 is gone. But the peak position is untestable under the flat regularisation window (97–143 V). The ungated contact shift is 0.11 eV, below DFT (0.19–0.26) and STS (0.25–0.55), and Passi's CNP ratio is still 1.25–1.85 vs 2.64.
+- **Next experiment:** I1. Use a Gaussian puddle average of the contact edge so the peak position can be tested. Then rerun Malec and the 11-25 p/n asymmetry sweep at DV* (the n-branch junction now closes at 2.7e12 cm⁻²).
+- **Environment note:** /sessions on the device VM is full again (0 B free) and the device network is slow (~30 kB/s, a full clone timed out). The computation ran in the cloud workspace on a fresh clone, with src unchanged. Commits were moved to the device as a git bundle for the push.
