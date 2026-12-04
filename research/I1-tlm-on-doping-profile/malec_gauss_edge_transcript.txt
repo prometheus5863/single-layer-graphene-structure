@@ -1,0 +1,32 @@
+VALIDATION Gaussian edge quadrature at n_c0 = 0 (sigma = n_puddle = 5.0e+11 cm^-2, 24 nodes, +/-5 sigma):
+  <|n|^1/2>  = 5.81367786e+07 vs exact sigma^1/2 2^1/4 Gamma(3/4)/sqrt(pi) = 5.81368317e+07 (rel. err 9.1e-07)
+  <|n|^-1/2> = 2.43256130e-08 vs exact sigma^-1/2 2^-1/4 Gamma(1/4)/sqrt(pi) = 2.43256043e-08 (rel. err 3.6e-07)
+  tolerance 10 x truncated mass (5.7e-07) + 1e-6 = 6.7e-06 -> PASS
+
+DV* = -0.1716 eV, V0 = 85 V, sigma_n = n_puddle. Data peak 120.0 V, ratio 5.54.
+model | lambda | L_c | rho_c (Ohm.cm^2) | RMS log err G-rule (12-02 flat window) | global peak V_g, ratio (G) [contact-side max, V_g >= 100 V] | RMS / peak V_g, ratio (R-rule, series bracket) | Passi CNP/-40V (2.64) | strips R<=0
+  ballistic |  5 nm |  0.5 um | 1.976e-06 | 0.428 (0.465) |  122.5,  2.18 [V_g>=100 max  122.5,  2.18] | 0.399 /  125.0,  2.36 |  1.40 | 0  POSITION PASS
+  ballistic |  5 nm |  1.0 um | 2.982e-06 | 0.259 (0.294) |  122.5,  2.96 [V_g>=100 max  122.5,  2.96] | 0.227 /  125.0,  3.19 |  1.52 | 0  POSITION PASS  HEIGHT PASS
+  ballistic |  5 nm | 10.0 um | 3.577e-06 | 0.139 (0.145) |  122.5,  4.72 [V_g>=100 max  122.5,  4.72] | 0.147 /  122.5,  5.07 |  1.61 | 0  POSITION PASS  HEIGHT PASS
+  diffusive |  5 nm |  0.5 um | 2.002e-06 | 0.508 (0.513) |  107.5,  1.80 [V_g>=100 max  107.5,  1.80] | 0.502 /  107.5,  1.82 |  1.24 | 0  POSITION PASS
+  diffusive |  5 nm |  1.0 um | 3.029e-06 | 0.329 (0.335) |  110.0,  2.50 [V_g>=100 max  110.0,  2.50] | 0.319 /  110.0,  2.54 |  1.36 | 0  POSITION PASS
+  diffusive |  5 nm | 10.0 um | 3.649e-06 | 0.156 (0.158) |  110.0,  4.08 [V_g>=100 max  110.0,  4.08] | 0.159 /  110.0,  4.14 |  1.44 | 0  POSITION PASS  HEIGHT PASS
+  [lambda 5 nm done; 5424 junction evaluations cached]
+  ballistic | 15 nm |  0.5 um | 1.977e-06 | 0.414 (0.444) |   87.5,  2.35 [V_g>=100 max  110.0,  2.21] | 0.387 /   87.5,  2.40 |  1.53 | 0
+  ballistic | 15 nm |  1.0 um | 2.984e-06 | 0.248 (0.277) |   87.5,  3.09 [V_g>=100 max  110.0,  2.99] | 0.219 /  122.5,  3.22 |  1.65 | 0  HEIGHT PASS
+  ballistic | 15 nm | 10.0 um | 3.579e-06 | 0.151 (0.153) |   87.5,  4.84 [V_g>=100 max  112.5,  4.77] | 0.159 /  122.5,  5.11 |  1.74 | 0  HEIGHT PASS
+  diffusive | 15 nm |  0.5 um | 1.994e-06 | 0.494 (0.490) |   92.5,  2.05 [V_g>=100 max  100.0,  2.00] | 0.483 /   92.5,  2.06 |  1.26 | 0
+  diffusive | 15 nm |  1.0 um | 2.986e-06 | nan (0.316) |    nan,   nan [V_g>=100 max    nan,   nan] | 0.302 /   95.0,  2.77 |   nan | 3
+  diffusive | 15 nm | 10.0 um | 3.534e-06 | nan (0.152) |    nan,   nan [V_g>=100 max    nan,   nan] | 0.158 /   95.0,  4.43 |   nan | 7
+  [lambda 15 nm done; 10848 junction evaluations cached]
+  ballistic | 27 nm |  0.5 um | 1.977e-06 | 0.405 (0.425) |   87.5,  2.57 [V_g>=100 max  100.0,  2.31] | 0.379 /   87.5,  2.62 |  1.62 | 0
+  ballistic | 27 nm |  1.0 um | 2.984e-06 | 0.241 (0.262) |   87.5,  3.36 [V_g>=100 max  100.0,  3.09] | 0.214 /   87.5,  3.42 |  1.75 | 0  HEIGHT PASS
+  ballistic | 27 nm | 10.0 um | 3.579e-06 | 0.161 (0.160) |   87.5,  5.25 [V_g>=100 max  100.0,  4.90] | 0.169 /   87.5,  5.34 |  1.83 | 0  HEIGHT PASS
+  diffusive | 27 nm |  0.5 um | 1.998e-06 | nan (0.473) |    nan,   nan [V_g>=100 max    nan,   nan] | 0.471 /   92.5,  2.36 |   nan | 13
+  diffusive | 27 nm |  1.0 um | 2.994e-06 | nan (0.306) |    nan,   nan [V_g>=100 max    nan,   nan] | 0.296 /   92.5,  3.13 |   nan | 14
+  diffusive | 27 nm | 10.0 um | 3.546e-06 | nan (0.160) |    nan,   nan [V_g>=100 max    nan,   nan] | 0.167 /   92.5,  4.94 |   nan | 18
+  [lambda 27 nm done; 16272 junction evaluations cached]
+
+Summary per model: best RMS (G) | peak position within 20 V of 120 V | height within 2x of 5.54 | both | Passi range
+  ballistic: best RMS 0.139 (lambda 5 nm, L_c 10 um; 12-02 same case 0.145) | position 3/9 | height 6/9 | both 2/9 | global peak V_g 87.5-122.5 V | contact-side max V_g 100.0-122.5 V | G-rule invalid (strip R<=0) 0/9 | Passi 1.40-1.83
+  diffusive: best RMS 0.156 (lambda 5 nm, L_c 10 um; 12-02 same case 0.158) | position 3/9 | height 1/9 | both 1/9 | global peak V_g 92.5-110.0 V | contact-side max V_g 100.0-110.0 V | G-rule invalid (strip R<=0) 5/9 | Passi 1.24-1.44
