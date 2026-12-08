@@ -193,6 +193,25 @@ One dated entry per daily session: mode, idea, what was done, result in one line
 - **Next experiment:** I1. Digitise Huard 2008 Fig. 2a (TiAu1/TiAu2) through the built-in-browser ar5iv route that worked for Malec on 11-30. Compare it with the 12-05 no-refit ΔR(|n|) and apply the kill rule. If the image does not load, the PDF is needed in the connected folder.
 - **Environment note:** /sessions on the device VM is full again (0 B free, other sessions' data), and /tmp/work belongs to another session, so the clone went to a fresh mktemp directory under /tmp.
 
+## 2026-12-08 (Tue) — EXECUTE — I1 → KILLED
+- **Mode decision:** it is Tuesday (IST) and three ideas are live (I1 running, I5 new, I9 new), so today is EXECUTE. I1 has the most progress and its 12-07 step was unblocked, so it was picked.
+- **Done:** I1 experiment 11.
+  - Huard 2008 Fig. 2a (TiAu1, R_odd·w vs n) was digitised from the ar5iv image in the device's built-in browser, using in-page canvas pixels (`huard2008_fig2a_digitised.csv`).
+  - Fig. 4 was read at spot values to fix the data-to-model mapping (`huard2008_fig4_spot_values.csv`).
+  - The data were compared with the committed 12-05 no-refit ΔR (`run_huard_fig2a_compare.py`). Nothing in src was imported or re-run.
+  - Validation: the calibration recovers the printed ticks n = 1–4, max |resid| 0.011 < 0.05. PASS.
+- **Result:** **the kill rule is HIT, so I1 is KILLED.**
+  - The per-junction quantity is R_odd·w. Huard's Fig. 4 plots it as "r" against the single-junction Eq. 3 bound, and Pd1 sits at 1.09–1.15× that bound. A first pass that used Eq. 2's literal r = 2·R_odd·w found no kill; it was corrected before anything was committed.
+  - On this mapping the model is 2.0–3.7× (L_c 1) and 2.5–4.1× (L_c 10) above the data in all 34 bins over 1.2–4.55×10¹².
+  - The shape matches (rise 1.19–1.22 vs 1.17) but the magnitude misses by ~2.5×.
+  - The thesis material is kept. One post-hoc caveat is flagged for Harsh and not acted on: the under-contact R_mg asymmetry in ΔR.
+- **Next experiment:** I5. Read arXiv:1706.03457 and 1801.00620, then build the Kwant k_y-resolved NS junction (validation: normal-incidence R_A = 1, G = 2G_0). The fallback, if I5 is blocked, is I9's `run_bm_vstar_window.py`. Two ideas are live (I5, I9), so the next forge is on Sunday.
+- **Environment note:**
+  - /sessions on the device VM is full again (0 B free, other sessions' data), so the clone went to a fresh mktemp directory under /tmp.
+  - The digitising and the comparison ran on the device. git push from the device VM was refused (Cowork 403, as on 12-05/06/07).
+  - The computer then dropped off the bridge before the bundle could be written to `_to_push/`. The same commits were rebuilt on a fresh clone in the cloud workspace (identical script output) and delivered as a bundle and patches in the session.
+  - **Not pushed.** The bundle never reached the computer, and the 12-09 run redid experiment 11 independently and pushed it. So the files named above (`huard2008_fig2a_digitised.csv`, `huard2008_fig4_spot_values.csv`, `run_huard_fig2a_compare.py`, `RESULT-2026-12-08.md`) are not in the repo; this entry only records that the 12-08 run happened. Its numbers agree with 12-09 (same per-junction mapping r = R_odd·w; model ~2.5× at L_c 1 µm and ~2.9× at 10 µm over 2–4×10¹² cm⁻²).
+
 ## 2026-12-09 (Wed) — EXECUTE — I1 → KILLED
 - **Mode decision:** it is Wednesday (IST) and three ideas are live (I1 running, I5 new, I9 new), so today is EXECUTE. I1 has the most progress and an unblocked next step (set on 12-07), so it was picked. (There is no 12-08 entry; that day's run did not log.)
 - **Done:** digitised Huard 2008 Fig. 2a (four TiAu1 probe pairs) and Fig. 4 (TiAu1, TiAu2, Pd1, Pd2 and the dashed Eq. 3 line). The ar5iv PNGs were read in the device's built-in browser; the shells are still proxy-blocked. Ran `run_huard_digitised_compare.py` against the 12-05 no-refit ΔR, with no recomputation.
