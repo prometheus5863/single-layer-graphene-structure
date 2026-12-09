@@ -192,3 +192,15 @@ One dated entry per daily session: mode, idea, what was done, result in one line
 - **Result:** not killed, but the claim narrows. "R_c peaks where the gate neutralises the contact" is Malec's own reading, and Chaves 2015 publishes the same model class (fitted for Pd/Ni/Ti). Berdebes 2011 already does R_odd with a gate-tuned edge and a ballistic junction, and finds a sign change at neutrality in a dual-gate geometry. What survives: a DFT-consistent single Au step with no per-metal fit; one calibration reproducing both Malec and Huard with no refit; and the single-gate R_odd(n) maximum at n_g*, which must be reconciled with Berdebes. The strength is incremental. It is publishable only if the Huard comparison becomes quantitative. A kill rule for the joint claim was added (digitised Huard off by > 2×).
 - **Next experiment:** I1. Digitise Huard 2008 Fig. 2a (TiAu1/TiAu2) through the built-in-browser ar5iv route that worked for Malec on 11-30. Compare it with the 12-05 no-refit ΔR(|n|) and apply the kill rule. If the image does not load, the PDF is needed in the connected folder.
 - **Environment note:** /sessions on the device VM is full again (0 B free, other sessions' data), and /tmp/work belongs to another session, so the clone went to a fresh mktemp directory under /tmp.
+
+## 2026-12-09 (Wed) — EXECUTE — I1 → KILLED
+- **Mode decision:** it is Wednesday (IST) and three ideas are live (I1 running, I5 new, I9 new), so today is EXECUTE. I1 has the most progress and an unblocked next step (set on 12-07), so it was picked. (There is no 12-08 entry; that day's run did not log.)
+- **Done:** digitised Huard 2008 Fig. 2a (four TiAu1 probe pairs) and Fig. 4 (TiAu1, TiAu2, Pd1, Pd2 and the dashed Eq. 3 line). The ar5iv PNGs were read in the device's built-in browser; the shells are still proxy-blocked. Ran `run_huard_digitised_compare.py` against the 12-05 no-refit ΔR, with no recomputation.
+  - Validation: the dashed line's log-log slope is −0.504, against an exact −0.5. PASS.
+  - Side finding: Huard's plotted bound is 0.74× the printed Eq. 3.
+- **Result:** the 12-07 kill rule is **HIT**, so **I1 is KILLED.** The model is 2.5–3.5× (L_c 1 µm) and 2.9–4.0× (10 µm) above TiAu1 R_odd·w at 6/6 densities over 1.2–4×10¹², and 3.6–4.5× above TiAu2. Sign and shape match: the n = 2–4 log slope is +0.07 for the data and +0.07/+0.12 for the model. Possible revival routes, for Harsh to judge (neither was pre-registered): Huard uses Ti/Au probes, not clean Au; and the plotted bound is 0.74× the printed one.
+- **Next experiment:** the live ideas are I5 and I9 (2), so Thursday is EXECUTE. I5: read arXiv:1706.03457 and 1801.00620 (novelty threat). Then build a Kwant k_y-resolved NS junction, validated on normal-incidence R_A = 1 (G = 2G₀).
+- **Environment note:**
+  - /sessions on the device VM is full (0 B free), and /tmp/work belongs to another session, so the clone went to a fresh mktemp directory under /tmp.
+  - The device has no scipy, but none was needed today.
+  - A copy of the figure for viewing was left in `C:\scheduled harsh\_session_tmp\` (deleting is not permitted there).
