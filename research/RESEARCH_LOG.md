@@ -223,3 +223,15 @@ One dated entry per daily session: mode, idea, what was done, result in one line
   - /sessions on the device VM is full (0 B free), and /tmp/work belongs to another session, so the clone went to a fresh mktemp directory under /tmp.
   - The device has no scipy, but none was needed today.
   - A copy of the figure for viewing was left in `C:\scheduled harsh\_session_tmp\` (deleting is not permitted there).
+
+## 2026-12-10 (Thu) — EXECUTE — I5
+- **Mode decision:** it is Thursday (IST) and two ideas are live (I5 new, I9 new), so today is EXECUTE. Both were at 0 days. I5 was picked because its next step (set on 12-08 and 12-09) was unblocked and it serves the registered title directly. I9 waits.
+- **Done:**
+  - The FORGE day-1 novelty reads, written to `research/I5-graphene-sc-andreev-contact-doping/NOVELTY-2026-12-10.md`. There were 3 searches and 2 page fetches, both OK: arXiv:1706.03457 (PDF) and arXiv:1801.00620 (ar5iv).
+  - I5 experiment 1: `run_ns_kwant_ky.py`, a k_y-resolved monolayer-graphene NS junction in Kwant (honeycomb BdG, wraparound, armchair interface). It already carries the exponential contact-tail hook.
+  - Validation: normal incidence R_A = 1, with max deviation 2.7×10⁻⁴. PASS.
+- **Result:** I5 is not killed, but the wedge narrows. Takane 2017 already does the work-function-motivated exponential tail with a λ sweep in **bilayer** graphene, with only a qualitative data comparison, and finds no λ dependence for λ ≥ 40 nm. That leaves monolayer graphene, a per-SC ΔE_F, and a quantitative fit. The builder works. One lattice artefact turned up: an atomically abrupt armchair step gives R_A = 0.87–0.89 through K↔K′ scattering, so steps are rounded over 3a. Success metric (a) is not yet tested.
+- **Next experiment:** I5. Run the λ sweep (0, 5, 15, 40 nm) of the k_y-integrated G_NS(eV)/G_N at the I2 ΔE_F for Nb, Al and NbSe2, with Δ lowered to 0.002–0.003t. Validation: λ = 0, E_F ≫ Δ, eV → 0, against Beenakker's closed form. I9's `run_bm_vstar_window.py` is the fallback.
+- **Environment note:**
+  - /sessions on the device VM is full again (0 B free, other sessions' data), so the device clone went to /tmp/work.
+  - Kwant needs numpy < 2 and Cython < 3.1 to build (`uv venv -p 3.11`, then `uv pip install setuptools "numpy<2" "scipy<1.14" "cython<3.1"`, then `uv pip install --no-build-isolation kwant`). The computation ran in the cloud workspace on a fresh clone, with src unchanged.
