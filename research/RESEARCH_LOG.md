@@ -235,3 +235,11 @@ One dated entry per daily session: mode, idea, what was done, result in one line
 - **Environment note:**
   - /sessions on the device VM is full again (0 B free, other sessions' data), so the device clone went to /tmp/work.
   - Kwant needs numpy < 2 and Cython < 3.1 to build (`uv venv -p 3.11`, then `uv pip install setuptools "numpy<2" "scipy<1.14" "cython<3.1"`, then `uv pip install --no-build-isolation kwant`). The computation ran in the cloud workspace on a fresh clone, with src unchanged.
+
+## 2026-12-11 (Fri) — EXECUTE — I5
+- **Mode decision:** it is Friday (IST) and two ideas are live (I5 running, I9 new), so today is EXECUTE. I5 was picked because it has the most progress and its next step (set on 12-10) was unblocked.
+- **Done:** I5 experiment 2, `run_ns_lambda_sweep.py`. This is the λ sweep (0, 5, 15, 40 nm) of the k_y-integrated G_NS(eV)/G_N, with the under-contact level taken from src's W-rule (Al +0.48, Nb +0.46, NbSe2 −0.30 eV), Δ = 0.003t, and μ_N = 0.5Δ.
+  - Validation: λ = 0, eV → 0, G_NS/G_N0 = 1.342–1.350 against the exact 4/3 (Beenakker 2006). Max error 1.2 %, PASS.
+- **Result:** the specular dip at eV = μ_N survives for every SC and every λ. Its visibility moves by ≤ 1.7 % over 0–40 nm, because it is set by the gate-tuned N-side DOS zero and not by the contact doping. Success metric (a) is met at E_F ≫ Δ; (b) is not met. Kill clause 2 is close but not formally hit, since 100–250 nm is untested. The profile does reshape the line shape: the NbSe2 p–n tail drops G_N/G_N0 from 0.86 to 0.61 and raises G_NS/G_N(0.9Δ) by 58 %. Al and Nb are indistinguishable. Re-scoping I5 to the line shape is flagged as Harsh's call.
+- **Next experiment:** I5 at λ = 100 and 250 nm, dip energies only, NbSe2 first, to close kill clause 2. If it hits, I5 is KILLED, and I9's `run_bm_vstar_window.py` is next.
+- **Environment note:** /sessions on the device VM is full again (0 B free), so the device clone went to /tmp/work. The computation ran in the cloud workspace on a fresh clone, with src unchanged. The validation reference (R_A = cos²α → 4/3) was cross-checked with a throwaway continuum Dirac-BdG matching script (not committed).
