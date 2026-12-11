@@ -1,0 +1,16 @@
+VALIDATION {'E_over_Delta': 0.01, 'mu_N_t': 0.006, 'mu_c_t': 0.3, 'Ne_sum': 392.0, 'G_NS_over_G_N0': 1.3495069437562393, 'G_N_over_G_N0': 0.8649463103559749, 'exact': 1.3333333333333333, 'rel_err': 0.01213020781717944}
+VALIDATION {'E_over_Delta': 0.02, 'mu_N_t': 0.006, 'mu_c_t': 0.3, 'Ne_sum': 392.0, 'G_NS_over_G_N0': 1.342220467399976, 'G_N_over_G_N0': 0.8649763456843856, 'exact': 1.3333333333333333, 'rel_err': 0.006665350549982074}
+VALIDATION G_NS/G_N0 -> 4/3: max rel err 1.21e-02 -> PASS  (10s)
+Al     lam=  0.0 nm mu_c=+0.482 eV  vis=0.966  G_N/G_N0=0.866  (32s)
+Al     lam=  5.0 nm mu_c=+0.482 eV  vis=0.968  G_N/G_N0=0.891  (69s)
+Al     lam= 15.0 nm mu_c=+0.482 eV  vis=0.970  G_N/G_N0=0.929  (144s)
+Al     lam= 40.0 nm mu_c=+0.482 eV  vis=0.973  G_N/G_N0=0.970  (312s)
+Nb     lam=  0.0 nm mu_c=+0.464 eV  vis=0.966  G_N/G_N0=0.866  (336s)
+Nb     lam=  5.0 nm mu_c=+0.464 eV  vis=0.968  G_N/G_N0=0.891  (374s)
+Nb     lam= 15.0 nm mu_c=+0.464 eV  vis=0.970  G_N/G_N0=0.930  (448s)
+Nb     lam= 40.0 nm mu_c=+0.464 eV  vis=0.973  G_N/G_N0=0.971  (617s)
+NbSe2  lam=  0.0 nm mu_c=-0.297 eV  vis=0.966  G_N/G_N0=0.858  (640s)
+NbSe2  lam=  5.0 nm mu_c=-0.297 eV  vis=0.964  G_N/G_N0=0.829  (678s)
+NbSe2  lam= 15.0 nm mu_c=-0.297 eV  vis=0.960  G_N/G_N0=0.762  (751s)
+NbSe2  lam= 40.0 nm mu_c=-0.297 eV  vis=0.950  G_N/G_N0=0.609  (921s)
+done in 921s
