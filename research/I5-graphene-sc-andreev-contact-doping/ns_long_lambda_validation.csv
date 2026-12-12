@@ -1,0 +1,2 @@
+geometry_lam_nm,E_over_Delta,Ne_sum,G_N_over_G_N0,exact,abs_err,status
+250.0,0.5,78.0,1.0,1.0,0.0,PASS
