@@ -258,3 +258,14 @@ One dated entry per daily session: mode, idea, what was done, result in one line
 - **Result:** **I10 is LIVE** (status new). In the src 1/(1+x/λ) tail, the pn junction sits at x = λn_c/|n_g|. That gives a one-parameter law for the FP cavity, L*(n_g) = L − 2λn_c/|n_g|, testable with one λ across device lengths. Calado hand-sets the n-region; Ben Shalom infers L*(V_g) with no model. The closest theory threat (arXiv:2603.01269) has not been read in full yet.
 - **Next experiment:** EXECUTE Monday. I9 and I10 are both at 0 days. **I10 goes first**: its day-1 step is cheap (read 2603.01269 in full, then `run_fp_cavity_law.py`), and it has a concrete data target (Ben Shalom Fig. S3a). I9's `run_bm_vstar_window.py` follows.
 - **Environment note:** /sessions on the device VM is full again (0 B free), and /tmp/work belongs to another session, so the clone went to a fresh mktemp directory under /tmp. git push from the device VM was refused (Cowork 403). A bundle of the 12-12 commits plus today's, rebased onto 7bc89dc, is in `_to_push/2026-12-13/`.
+
+## 2026-12-14 (Mon) — EXECUTE — I10
+- **Mode decision:** it is Monday (IST) and two ideas are live (I9 new, I10 new), so today is EXECUTE. I10 was picked, as planned on 12-13: its day-1 step was unblocked and it has a concrete data target. I9 waits.
+- **Done:**
+  - Prior-art kill check. arXiv:2603.01269 (Rycerz 2026) was read in full; it uses a gate profile with fixed edges, has no contact doping, no FP and no Calado/Ben Shalom, so it is not a kill. One targeted search turned up only constant-L FP extractions.
+  - Calado 2015 was re-fetched for numbers.
+  - I10 experiment 1, `run_fp_cavity_law.py` (src imported unchanged). It computes the WKB cavity phase on the src contact level n_c for the src 1/(1+x/λ) tail, an exponential tail and a constant shift. The compared quantity is the Fourier length L_app = dφ/dk_g, against Calado's two MoRe devices.
+  - Validation: n_c = 0 gives L_app = L, with deviation 7.8e-14. PASS.
+- **Result:** the src tail gives L_app > L for every λ, so it **cannot** reproduce Calado's L_FP < L, and the FORGE law is ruled out on sign alone. An exponential tail fits both lengths with one λ = 85–106 nm (RMS 0.03), close to Echtermeyer's 100–200 nm and 17–21× I1's 5 nm. A constant 100 nm shift also fits Calado's two numbers exactly, so the decision moves to density-resolved data. I10 was re-scoped to the exponential tail, not killed.
+- **Next experiment:** digitise Ben Shalom 2016 Supp. Fig. S3a L*(ΔV_g) (Nb, several L). Then fit the exponential tail, the constant shift and the src tail on L_app(n) (AIC, kill clause 2, metric (a)). I9's `run_bm_vstar_window.py` remains the fallback.
+- **Environment note:** /sessions on the device VM is full again (0 B free), so the device clone went to /tmp/hwork. The computation ran in the cloud workspace on a fresh clone, with src unchanged.
