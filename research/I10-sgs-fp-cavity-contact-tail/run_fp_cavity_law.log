@@ -1,0 +1,17 @@
+VALIDATION n_c=0: max |phi/(k L)-1|, |L_app/L-1| = 7.84e-14 -> PASS
+n_c(Nb, W=4.3 eV) = +1.582e+13 cm^-2
+n_c(Mo (MoRe low), W=4.6 eV) = +1.114e+13 cm^-2
+n_c(Re (MoRe high), W=4.96 eV) = +5.584e+12 cm^-2
+   shared lambda = 0.3 nm, RMS(L_app/L) = 0.1826
+Nb              src : lambda_A =      nan nm, lambda_D =      nan nm, ratio = nan
+   shared lambda = 84.6 nm, RMS(L_app/L) = 0.0286
+Nb              exp : lambda_A =  121.109 nm, lambda_D =   82.479 nm, ratio = 1.468
+   shared lambda = 0.3 nm, RMS(L_app/L) = 0.1788
+Mo (MoRe low)   src : lambda_A =      nan nm, lambda_D =      nan nm, ratio = nan
+   shared lambda = 106.4 nm, RMS(L_app/L) = 0.0308
+Mo (MoRe low)   exp : lambda_A =  158.476 nm, lambda_D =  104.404 nm, ratio = 1.518
+   shared lambda = 0.3 nm, RMS(L_app/L) = 0.1739
+Re (MoRe high)  src : lambda_A =      nan nm, lambda_D =      nan nm, ratio = nan
+   shared lambda = 150.4 nm, RMS(L_app/L) = 0.0462
+Re (MoRe high)  exp : lambda_A =  276.121 nm, lambda_D =      nan nm, ratio = nan
+const shift: delta_A = 100.0 nm, delta_D = 100.0 nm
