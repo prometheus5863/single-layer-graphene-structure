@@ -1,0 +1,18 @@
+# Ben Shalom et al., Nat. Phys. 12, 318 (2016), arXiv:1504.03286v2, Supplementary Fig. S3a (PDF p.10):
+# effective FP cavity length L* from the period of the R oscillations along the bias (V_b) axis, Nb contacts, one device, L ~= 0.25 um (lithographic).
+# Caption: C_g ~= 5e10 cm^-2 per V (from Shubnikov-de Haas). Hole side (dV_g < 0).
+# Digitised 2026-12-15 from the arXiv PDF rendered in the built-in browser (800x600 viewport, 10.0 px per V, 530 px per um);
+# axes calibrated on tick marks (x: -10/-5/0 ticks, 50 px per 5 V; y: 0.05/0.15/0.25 minor ticks, 53 px per 0.1 um).
+# y = intensity-weighted centroid of the red trace in the marker column; err_um = half-length of the printed error bar (blank = no bar printed).
+# Digitisation uncertainty ~ +-1 px: +-0.1 V, +-0.002 um.
+dVg_V,Lstar_um,err_um
+-13.7,0.238,
+-12.0,0.234,
+-10.2,0.227,
+-8.4,0.217,0.005
+-6.7,0.204,0.023
+-5.1,0.190,0.019
+-3.7,0.174,0.018
+-2.5,0.154,0.016
+-1.3,0.138,0.014
+-0.4,0.121,
