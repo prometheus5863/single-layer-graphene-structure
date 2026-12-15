@@ -1,0 +1,9 @@
+n_c(Nb, W=4.3 eV) = +1.582e+13 cm^-2 (src, unchanged)
+VALIDATION -dphi/d(eps/hbar v) vs L_pn: max rel err 2.92e-10 -> PASS
+src   L fixed 0.25 um k=1 lam/delta=    0.209 nm L=0.2500 um chi2=   619.75 AIC=   621.75 RMS(L*/L)=0.1804
+src   L free          k=2 lam/delta=    0.179 nm L=0.2383 um chi2=   602.39 AIC=   606.39 RMS(L*/L)=0.1781
+exp   L fixed 0.25 um k=1 lam/delta=    6.602 nm L=0.2500 um chi2=   176.54 AIC=   178.54 RMS(L*/L)=0.1059
+exp   L free          k=2 lam/delta=   16.931 nm L=0.3433 um chi2=     7.35 AIC=    11.35 RMS(L*/L)=0.0368
+const L fixed 0.25 um k=1 lam/delta=   22.962 nm L=0.2500 um chi2=   421.03 AIC=   423.03 RMS(L*/L)=0.1679
+const L free          k=1 lam/delta=   22.962 nm L=0.2500 um chi2=   421.03 AIC=   423.03 RMS(L*/L)=0.1679
+pow   L fixed, p=2.344 k=2 lam/delta=    3.881 nm L=0.2500 um chi2=    27.32 AIC=    31.32 RMS(L*/L)=0.0902
