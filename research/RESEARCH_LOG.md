@@ -269,3 +269,19 @@ One dated entry per daily session: mode, idea, what was done, result in one line
 - **Result:** the src tail gives L_app > L for every λ, so it **cannot** reproduce Calado's L_FP < L, and the FORGE law is ruled out on sign alone. An exponential tail fits both lengths with one λ = 85–106 nm (RMS 0.03), close to Echtermeyer's 100–200 nm and 17–21× I1's 5 nm. A constant 100 nm shift also fits Calado's two numbers exactly, so the decision moves to density-resolved data. I10 was re-scoped to the exponential tail, not killed.
 - **Next experiment:** digitise Ben Shalom 2016 Supp. Fig. S3a L*(ΔV_g) (Nb, several L). Then fit the exponential tail, the constant shift and the src tail on L_app(n) (AIC, kill clause 2, metric (a)). I9's `run_bm_vstar_window.py` remains the fallback.
 - **Environment note:** /sessions on the device VM is full again (0 B free), so the device clone went to /tmp/hwork. The computation ran in the cloud workspace on a fresh clone, with src unchanged.
+
+## 2026-12-15 (Tue) — EXECUTE — I10 → KILLED
+- **Mode decision:** it is Tuesday (IST) and two ideas are live (I9 new, I10 running), so today is EXECUTE. I10 was picked: it has the most progress, and its next step (Ben Shalom Fig. S3a) was unblocked.
+- **Done:** I10 experiment 2.
+  - Ben Shalom 2016 Supp. Fig. S3a was digitised (`benshalom2016_figS3a_digitised.csv`; one Nb device, L ≈ 0.25 µm, 10 points).
+    - ar5iv has no HTML for arXiv:1504.03286.
+    - Auto mode blocked loading a remote PDF library into the page; that was not retried.
+    - The arXiv PDF, which includes the SI, was rendered in the built-in browser's own viewer. The screenshot pixels were digitised with Python, axes calibrated on the ticks.
+  - `run_benshalom_bias_cavity.py` (src imported unchanged, Nb n_c = +1.58×10¹³ cm⁻² from the W-rule) fitted four tails to L*(n): src 1/x, exponential, constant shift, and a diagnostic power tail.
+  - New: S3a's L* comes from the bias period, and in WKB the bias period reads the pn-to-pn spacing exactly. Validation: numerical dφ/dε vs root-found L_pn, max rel err 2.9e-10. PASS.
+- **Result:** with the real L = 0.25 µm, the exponential tail needs λ = 6.6 nm (RMS 0.106). Calado (12-14) needed 85–121 nm on the same Nb n_c, a factor of 13–18. **Kill clause 2 hit, so I10 is KILLED.**
+  - The constant shift loses by ΔAIC 244, and the src tail fails again.
+  - S3a itself prefers a short tail of λ ≈ 4–7 nm, which agrees with I1's 5 nm.
+  - Caveat: the cross-device comparison is across SC (Nb vs MoRe), observable and lab.
+- **Next experiment:** only I9 is live (< 2), so the next run is a FORGE day by the mode rule. I9's `run_bm_vstar_window.py` is the standing EXECUTE item after that.
+- **Environment note:** /sessions on the device VM is full again (0 B free), so the device clone went to a fresh mktemp directory under /tmp. The device VM has no scipy, so the computation ran in the cloud workspace on a fresh clone, with src unchanged.
