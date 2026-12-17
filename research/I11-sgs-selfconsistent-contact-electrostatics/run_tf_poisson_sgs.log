@@ -1,0 +1,55 @@
+geometry: L = 0.250 um, C_g = 5.00e+10 cm^-2/V, eps_r = 3.9, d = 431.1 nm
+src W-rule Nb (W = 4.3 eV): n_c = +1.582e+13 cm^-2 -> U_c = 0.4641 V
+grid: 240 x 196, 34156 unknowns, 124 sheet nodes, min dx = 0.270 nm
+  validation Vg= -13.7 V  n_mid=-6.80189e+11  exact=-6.80189e+11  rel err 1.63e-10
+  validation Vg=  -5.1 V  n_mid=-2.52071e+11  exact=-2.52071e+11  rel err 1.60e-10
+  validation Vg=  -0.4 V  n_mid=-1.91919e+10  exact=-1.91919e+10  rel err 1.46e-10
+  validation Vg=  +3.0 V  n_mid=+1.47758e+11  exact=+1.47758e+11  rel err 1.59e-10
+VALIDATION mid-channel n vs parallel-plate + quantum capacitance: max rel err 1.63e-10 -> PASS
+  U_c=0.0200 V n_c=2.94e+10 conv A CNPdev=    nan V chi2=     506.3 RMS=0.2504 open 10/10
+  U_c=0.0200 V n_c=2.94e+10 conv B CNPdev=  -0.14 V chi2=     596.5 RMS=0.2582 open 10/10
+  U_c=0.0247 V n_c=4.47e+10 conv A CNPdev=    nan V chi2=     418.7 RMS=0.2397 open 10/10
+  U_c=0.0247 V n_c=4.47e+10 conv B CNPdev=  -0.16 V chi2=     536.5 RMS=0.2507 open 10/10
+  U_c=0.0304 V n_c=6.80e+10 conv A CNPdev=    nan V chi2=     324.7 RMS=0.2272 open 10/10
+  U_c=0.0304 V n_c=6.80e+10 conv B CNPdev=  -0.20 V chi2=     474.6 RMS=0.2421 open 10/10
+  U_c=0.0375 V n_c=1.03e+11 conv A CNPdev=    nan V chi2=     223.4 RMS=0.2119 open 10/10
+  U_c=0.0375 V n_c=1.03e+11 conv B CNPdev=  -0.24 V chi2=     412.9 RMS=0.2324 open 10/10
+  U_c=0.0463 V n_c=1.57e+11 conv A CNPdev=    nan V chi2=     153.9 RMS=0.1975 open 10/10
+  U_c=0.0463 V n_c=1.57e+11 conv B CNPdev=  -0.30 V chi2=     354.6 RMS=0.2217 open 10/10
+  U_c=0.0570 V n_c=2.39e+11 conv A CNPdev=    nan V chi2=     190.9 RMS=0.1915 open 10/10
+  U_c=0.0570 V n_c=2.39e+11 conv B CNPdev=  -0.36 V chi2=     295.8 RMS=0.2097 open 10/10
+  U_c=0.0703 V n_c=3.64e+11 conv A CNPdev=    nan V chi2=     699.3 RMS=0.2297 open 9/10
+  U_c=0.0703 V n_c=3.64e+11 conv B CNPdev=  -0.44 V chi2=     231.8 RMS=0.1951 open 10/10
+  U_c=0.0867 V n_c=5.53e+11 conv A CNPdev=    nan V chi2=     677.8 RMS=0.2169 open 9/10
+  U_c=0.0867 V n_c=5.53e+11 conv B CNPdev=  -0.54 V chi2=     184.6 RMS=0.1805 open 10/10
+  U_c=0.1070 V n_c=8.41e+11 conv A CNPdev=    nan V chi2=     655.7 RMS=0.2035 open 9/10
+  U_c=0.1070 V n_c=8.41e+11 conv B CNPdev=  -0.65 V chi2=     133.9 RMS=0.1637 open 10/10
+  U_c=0.1319 V n_c=1.28e+12 conv A CNPdev=    nan V chi2=     633.0 RMS=0.1885 open 9/10
+  U_c=0.1319 V n_c=1.28e+12 conv B CNPdev=  -0.79 V chi2=      93.6 RMS=0.1456 open 10/10
+  U_c=0.1627 V n_c=1.94e+12 conv A CNPdev=    nan V chi2=     615.7 RMS=0.1773 open 9/10
+  U_c=0.1627 V n_c=1.94e+12 conv B CNPdev=  -0.97 V chi2=      61.8 RMS=0.1270 open 10/10
+  U_c=0.2006 V n_c=2.96e+12 conv A CNPdev=    nan V chi2=     617.0 RMS=0.1810 open 9/10
+  U_c=0.2006 V n_c=2.96e+12 conv B CNPdev=  -1.18 V chi2=      37.6 RMS=0.1080 open 10/10
+  U_c=0.2474 V n_c=4.50e+12 conv A CNPdev=    nan V chi2=     687.8 RMS=0.2349 open 8/10
+  U_c=0.2474 V n_c=4.50e+12 conv B CNPdev=  -1.43 V chi2=      22.6 RMS=0.0865 open 10/10
+  U_c=0.3051 V n_c=6.84e+12 conv A CNPdev=    nan V chi2=     688.7 RMS=0.2341 open 8/10
+  U_c=0.3051 V n_c=6.84e+12 conv B CNPdev=  -1.74 V chi2=      20.3 RMS=0.0692 open 10/10
+  U_c=0.3763 V n_c=1.04e+13 conv A CNPdev=    nan V chi2=     713.3 RMS=0.2452 open 8/10
+  U_c=0.3763 V n_c=1.04e+13 conv B CNPdev=  -2.13 V chi2=      29.4 RMS=0.0549 open 10/10
+  U_c=0.4640 V n_c=1.58e+13 conv A CNPdev=    nan V chi2=     828.9 RMS=0.3125 open 7/10
+  U_c=0.4640 V n_c=1.58e+13 conv B CNPdev=  -2.59 V chi2=      49.6 RMS=0.0499 open 10/10
+  U_c=0.4641 V n_c=1.58e+13 conv A CNPdev=    nan V chi2=     828.9 RMS=0.3125 open 7/10
+  U_c=0.4641 V n_c=1.58e+13 conv B CNPdev=  -2.59 V chi2=      49.6 RMS=0.0499 open 10/10
+  U_c=0.5000 V n_c=1.84e+13 conv A CNPdev=    nan V chi2=     852.0 RMS=0.3177 open 7/10
+  U_c=0.5000 V n_c=1.84e+13 conv B CNPdev=  -2.78 V chi2=      66.4 RMS=0.0544 open 10/10
+  U_c=0.6223 V n_c=2.85e+13 conv A CNPdev=    nan V chi2=     967.0 RMS=0.3495 open 7/10
+  U_c=0.6223 V n_c=2.85e+13 conv B CNPdev=  -3.43 V chi2=     115.1 RMS=0.0702 open 10/10
+  U_c=0.7746 V n_c=4.41e+13 conv A CNPdev=    nan V chi2=    1193.6 RMS=0.4128 open 6/10
+  U_c=0.7746 V n_c=4.41e+13 conv B CNPdev=  -4.22 V chi2=     181.7 RMS=0.0937 open 10/10
+  U_c=0.9641 V n_c=6.83e+13 conv A CNPdev=    nan V chi2=    1553.6 RMS=0.4838 open 5/10
+  U_c=0.9641 V n_c=6.83e+13 conv B CNPdev=  -5.21 V chi2=     275.5 RMS=0.1239 open 10/10
+  U_c=1.2000 V n_c=1.06e+14 conv A CNPdev=    nan V chi2=    2078.6 RMS=0.5265 open 5/10
+  U_c=1.2000 V n_c=1.06e+14 conv B CNPdev=  -6.42 V chi2=     405.2 RMS=0.1557 open 10/10
+BEST conv A: U_c = 0.0506 V (n_c = 1.885e+11 cm^-2, 0.11x src-Nb U_c, 0.01x n_c), chi2 = 143.4, AIC = 145.4, RMS(L*/L) = 0.1922; at src-Nb U_c: chi2 = 828.9, RMS = 0.3125
+BEST conv B: U_c = 0.2859 V (n_c = 6.005e+12 cm^-2, 0.62x src-Nb U_c, 0.38x n_c), chi2 = 19.2, AIC = 21.2, RMS(L*/L) = 0.0741; at src-Nb U_c: chi2 = 49.6, RMS = 0.0499, device CNP -1.64 V (best) / -2.59 V (Nb)
+diagnostic: local decay exponent of n(x) - n_mid over 20-80 nm (conv B best, dV = -5.1 V): p = 1.91
