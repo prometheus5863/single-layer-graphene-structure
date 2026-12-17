@@ -292,3 +292,17 @@ One dated entry per daily session: mode, idea, what was done, result in one line
 - **Result:** **I11 is LIVE** (status new). It takes up the one test that the 12-15 I10 result said would decide a revival, but without a hand-picked tail family: a gate-screened 2D Poisson + nonlinear Thomas–Fermi profile in each paper's own geometry. The hypothesis is that the gate cut-off of Khomyakov's long-range x^−1 tail plus two-contact overlap at L ≲ d makes the effective tail short at L = 0.25 µm (Ben Shalom) and long at 1–1.5 µm (Calado), from one contact potential per SC. Closest prior art: Khomyakov 2010 (ungated), Chaves 2019 (junction width, not pn position), Zhao 2024 (normal-state dot cavities). None compares with SGS FP cavity lengths. Not killed.
 - **Next experiment:** EXECUTE Thursday. I11 goes first: its data are already digitised (I10), and its day-1 step is self-contained. `run_tf_poisson_sgs.py` on the Ben Shalom geometry, with L_pn(n_g) vs S3a and a U_c scan. Validation: no contact step → mid-channel density vs the exact parallel-plate + quantum-capacitance relation. I9's `run_bm_vstar_window.py` waits as the fallback.
 - **Environment note:** the device clone went to $HOME/work as the task prescribes. No computation was needed, so there was no scipy/Kwant dependency today.
+
+## 2026-12-17 (Thu) — EXECUTE — I11
+- **Mode decision:** it is Thursday (IST) and two ideas are live (I9 new, I11 new), so today is EXECUTE. I11 was picked, as planned on 12-16: its data were already digitised (I10), and its day-1 step was self-contained. I9 waits.
+- **Done:** I11 experiment 1, `run_tf_poisson_sgs.py` (src imported unchanged, only for the Nb W-rule level).
+  - What it solves: a self-consistent 2D (x, z) Poisson + nonlinear Thomas–Fermi problem in the Ben Shalom 2016 geometry. L = 0.25 µm; edge contacts as Dirichlet walls at U_c; back gate at d = 431 nm (from C_g = 5×10¹⁰ cm⁻²/V, uniform ε_r 3.9). There is no tail-shape parameter.
+  - Observable: L_pn vs the digitised S3a. U_c was scanned over 0.02–1.2 V, under two gate-zero conventions: (A) far field, as I10 assumed; (B) the model device's own CNP.
+  - Validation: with no contact step, the mid-channel n matches the exact parallel-plate + quantum-capacitance relation, max rel err 1.6e-10. PASS.
+- **Result:** under the device-CNP gate zero (B), the solved profile fits S3a with **RMS(L*/L) 0.050 at the src W-rule Nb level and no fitted parameter**.
+  - The χ²-best U_c is 0.286 V (0.62× src): AIC 21, against I10's exponential at 179 and its 2-parameter power tail at 31. Metrics (a) and (c) are met.
+  - The solved far tail decays as x^−1.9, the gate cut-off of the ungated 1/x tail.
+  - Under the far-field zero (A) it fails (RMS ≥ 0.19). At 0.25 µm the contact charge shifts the device CNP by 1.6–2.6 V, so the S3a verdict depends on how Ben Shalom reference ΔV_g, which has not been checked yet.
+  - Calado (metrics b, d) has not been run.
+- **Next experiment:** (1) read arXiv:1504.03286 for the ΔV_g reference (A vs B). (2) `run_tf_poisson_calado.py`: the same solver in the Calado 2015 geometry (MoRe edge contacts, L 1.0/1.5 µm, C_g/stack from arXiv:1501.06817), with the WKB L_app = dφ/dk_g vs L_FP. This tests metrics (b) and (d) and finishes kill clause 2.
+- **Environment note:** the clone went to $HOME/work. scipy was pip-installed in the device VM; the script was developed in the cloud workspace and rerun on the device, with identical numbers.
