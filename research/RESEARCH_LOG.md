@@ -306,3 +306,14 @@ One dated entry per daily session: mode, idea, what was done, result in one line
   - Calado (metrics b, d) has not been run.
 - **Next experiment:** (1) read arXiv:1504.03286 for the ΔV_g reference (A vs B). (2) `run_tf_poisson_calado.py`: the same solver in the Calado 2015 geometry (MoRe edge contacts, L 1.0/1.5 µm, C_g/stack from arXiv:1501.06817), with the WKB L_app = dφ/dk_g vs L_FP. This tests metrics (b) and (d) and finishes kill clause 2.
 - **Environment note:** the clone went to $HOME/work. scipy was pip-installed in the device VM; the script was developed in the cloud workspace and rerun on the device, with identical numbers.
+
+## 2026-12-19 (Sat) — EXECUTE — I11 → KILLED
+- **Mode decision:** Saturday (IST), two ideas live (I9 new, I11 running), so EXECUTE. I11 was picked because it has the most progress and its next step was unblocked. There is no 12-18 entry: no run happened that day.
+- **Done:**
+  - Read Ben Shalom 2016 (arXiv:1504.03286) for the ΔV_g reference. ΔV_g is counted from the NP, which contact doping shifts negative by a few V, more for shorter devices. That confirms gate zero B, so the 12-17 S3a fit stands.
+  - Fixed the Calado geometry: 285 nm SiO2; C_g = 5×10¹⁰ cm⁻²/V read from the Fig. 1 twin axis, the same d as Ben Shalom.
+  - I11 experiment 2, `run_tf_poisson_calado.py`: the experiment-1 solver, unchanged, in the Calado A/D geometry. WKB Fourier length dφ/dk_mid is compared with L_FP at the W-rule Mo/Re/Nb levels and the S3a level, plus a U_c scan from 0.05 to 1.5 V. Sensitivity run over d = 150–700 nm.
+  - Validation: uniform sheet gives L_app = L, rel err 2.5e-13. PASS.
+- **Result:** the self-consistent profile gives L_app ≥ L at every U_c: A 1.50–1.56 µm vs 1.3, D 1.00–1.04 µm vs 0.8. D is off by at least 25 %, so **kill clause 2 is HIT and I11 is KILLED.** The pn points sit only 4–28 nm from the walls, and the gated tail (p ≈ 1.9 < 2) lengthens the Fourier length. What survives: the parameter-free fit to S3a, and the finding that Calado's ≈ 100 nm/side shortening is not edge-contact electrostatics.
+- **Next experiment:** only I9 is live (< 2), and tomorrow is Sunday, so 12-20 is FORGE (up to 2 candidates; the seed list is used up). I9's `run_bm_vstar_window.py` is the standing EXECUTE item after that.
+- **Environment note:** the clone is in $HOME/work. scipy was pip-installed in the device VM, and everything ran there (14 s).
