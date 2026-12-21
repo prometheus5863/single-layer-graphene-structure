@@ -1,0 +1,22 @@
+  check (not validation): uniform channel k_F L = 50: e Ic RN/Delta = 2.431 (Titov-Beenakker high-doping limit 2.44)
+  check (not validation): uniform channel k_F L = 200: e Ic RN/Delta = 2.451 (Titov-Beenakker high-doping limit 2.44)
+VALIDATION uniform Dirac-point channel, k_lead L = 2000: e Ic RN / Delta = 2.0821 vs 2.08 (Titov & Beenakker 2006), rel err 9.95e-04 -> PASS
+grid: 124 sheet nodes / slabs, sum of slab widths 0.250000 um
+model derived_srcNb: U_c = 0.4641 V, device CNP -2.593 V, k_lead L = 176.3
+model derived_S3abest: U_c = 0.2859 V, device CNP -1.640 V, k_lead L = 108.6
+  derived_srcNb: |dVg|= 2.5 V  Ic(-)/Ic(+) raw 0.235 smooth 0.297 | GN ratio 0.377 | abrupt-step Ic ratio 0.941 | eIcRN/D +2.89 -2.16
+  derived_srcNb: |dVg|= 5.0 V  Ic(-)/Ic(+) raw 0.215 smooth 0.266 | GN ratio 0.342 | abrupt-step Ic ratio 0.919 | eIcRN/D +2.96 -2.11
+  derived_srcNb: |dVg|= 7.5 V  Ic(-)/Ic(+) raw 0.281 smooth 0.239 | GN ratio 0.316 | abrupt-step Ic ratio 0.901 | eIcRN/D +2.96 -2.37
+  derived_srcNb: |dVg|=10.0 V  Ic(-)/Ic(+) raw 0.217 smooth 0.241 | GN ratio 0.314 | abrupt-step Ic ratio 0.886 | eIcRN/D +2.95 -2.13
+  derived_srcNb: |dVg|=12.5 V  Ic(-)/Ic(+) raw 0.217 smooth 0.239 | GN ratio 0.312 | abrupt-step Ic ratio 0.874 | eIcRN/D +2.94 -2.17
+  derived_srcNb: |dVg|=15.0 V  Ic(-)/Ic(+) raw 0.230 smooth 0.241 | GN ratio 0.313 | abrupt-step Ic ratio 0.862 | eIcRN/D +2.93 -2.23
+  derived_srcNb: 11 hole-side I_c maxima for dV_g in [-20,-1] V; spacing [1.3, 2.6, 2.3, 2.2, 2.0, 1.8, 1.6, 1.5, 1.3, 1.2] V
+  derived_srcNb: hole-side I_c peak-to-peak / mean = 1.185; electron side = 1.171
+  derived_S3abest: |dVg|= 2.5 V  Ic(-)/Ic(+) raw 0.357 smooth 0.282 | GN ratio 0.365 | abrupt-step Ic ratio 0.906 | eIcRN/D +2.93 -2.52
+  derived_S3abest: |dVg|= 5.0 V  Ic(-)/Ic(+) raw 0.308 smooth 0.253 | GN ratio 0.334 | abrupt-step Ic ratio 0.871 | eIcRN/D +2.94 -2.45
+  derived_S3abest: |dVg|= 7.5 V  Ic(-)/Ic(+) raw 0.235 smooth 0.270 | GN ratio 0.346 | abrupt-step Ic ratio 0.843 | eIcRN/D +2.91 -2.16
+  derived_S3abest: |dVg|=10.0 V  Ic(-)/Ic(+) raw 0.301 smooth 0.271 | GN ratio 0.348 | abrupt-step Ic ratio 0.821 | eIcRN/D +2.89 -2.40
+  derived_S3abest: |dVg|=12.5 V  Ic(-)/Ic(+) raw 0.294 smooth 0.282 | GN ratio 0.358 | abrupt-step Ic ratio 0.801 | eIcRN/D +2.87 -2.28
+  derived_S3abest: |dVg|=15.0 V  Ic(-)/Ic(+) raw 0.291 smooth 0.290 | GN ratio 0.366 | abrupt-step Ic ratio 0.785 | eIcRN/D +2.85 -2.23
+  derived_S3abest: 12 hole-side I_c maxima for dV_g in [-20,-1] V; spacing [1.5, 1.2, 2.5, 2.2, 2.1, 1.8, 1.7, 1.6, 1.3, 1.2, 1.0] V
+  derived_S3abest: hole-side I_c peak-to-peak / mean = 1.318; electron side = 1.127
