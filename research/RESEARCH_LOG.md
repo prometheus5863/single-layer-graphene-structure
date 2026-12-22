@@ -333,3 +333,19 @@ One dated entry per daily session: mode, idea, what was done, result in one line
 - **Result:** with no refit, the model predicts **I_c(−)/I_c(+) = 0.24–0.30** at |ΔV_g| 2.5–15 V, nearly the same at both U_c. The abrupt step predicts 0.79–0.94, so the data will separate the two by 3–4×. I_cR_N is not constant: 2.9–3.0 Δ/e on the n side vs 2.1–2.5 on the p side, against Rycerz's null. The hole-side I_c FP spacing rises from 1.0 to 2.6 V with |ΔV_g|. No metric is decided yet, because the data are not digitised.
 - **Next experiment:** digitise Ben Shalom 2016 I_c(ΔV_g) (or I_cR_n/R_n) for the L ≈ 0.25 µm Nb device (arXiv:1504.03286) via the 12-15 built-in-browser PDF route. Compute the measured p/n ratio at the 6 |ΔV_g| and the hole-side FP spacing, then apply metrics (a)–(c) and kill clause 2. Kill clause 3 clock: day 1 of 3 used.
 - **Environment note:** the clone went to $HOME/work. scipy was pip-installed in the device VM, and everything ran there (75 s).
+
+## 2026-12-22 (Tue) — EXECUTE — I12
+- **Mode decision:** Tuesday (IST), two ideas live (I9 new, I12 running), so EXECUTE. I12 was picked as planned on 12-21: it has the most progress, and its next step (digitising the data) was unblocked. I9 waits.
+- **Done:** I12 experiment 2, `compare_benshalom_ic.py`.
+  - Opened the Ben Shalom 2016 arXiv PDF in the built-in browser's viewer and saved Figs. 1b, 2b and 2c as lossless 1:1 PNG crops (committed), then digitised them with axes calibrated on the tick labels.
+  - Fig. 2b gives I_c(ΔV_g) for the same L = 0.25 µm device (−12…+3 V; the electron side clips above +3 V). Fig. 1b gives R_n(ΔV_g) for the same device. Fig. 2c gives I_cR_n for an L = 0.3 µm device.
+  - Compared all three with the 12-21 no-refit prediction (unchanged).
+  - Validation: the Fig. 1b ballistic dashes vs the exact h/(4e²N), RMS 1.29 px. PASS.
+  - arxiv.org is proxy-blocked from both shells, so the PDF could not be downloaded.
+- **Result:** the derived profile gets the same device's normal-state p/n R_n asymmetry within 4–14 % at 6/6 densities (data 3.2–3.6). The abrupt step gives 1.1.
+  - **Metric (b) met:** the hole-side I_c FP spacing is 1.3–1.7 V, and the model is within 15 % at 5/5 intervals.
+  - **Metric (c) met** on every data set.
+  - **Metric (a) undecided:** the two-device composite I_c ratio (0.22–0.24) is within 8–31 % of the model, but the same-device direct ratio at 1–2 V (0.08–0.10) is 3–4× below it.
+  - No kill clause hit.
+- **Next experiment:** read the Ben Shalom SI for the Fig. 2b temperature and any base-T I_c data on the L 0.25 µm device, to settle direct vs composite. Then the owed targeted novelty search → `NOVELTY-<date>.md`. Kill clause 3 clock: closed (data found).
+- **Environment note:** the device clone went to $HOME/work. Digitisation and analysis ran in the cloud workspace on a fresh clone, because the screenshots land there. src and the 12-21 outputs are unchanged. The commits were moved to the device clone as a git bundle and pushed from there.
