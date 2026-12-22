@@ -1,0 +1,12 @@
+# Hole-side I_c maxima spacing: Fig. 2b (L 0.25 um) vs 12-21 model; same detrend/peak finder for both.
+model,data_midpoint_dVg_V,data_spacing_V,model_spacing_nearest_V,rel_dev
+derived_srcNb,-9.00,1.72,1.82,+0.058
+derived_srcNb,-7.35,1.58,1.64,+0.038
+derived_srcNb,-5.81,1.50,1.64,+0.093
+derived_srcNb,-4.40,1.32,1.46,+0.106
+derived_srcNb,-2.99,1.50,1.32,-0.120
+derived_S3abest,-9.00,1.72,1.88,+0.093
+derived_S3abest,-7.35,1.58,1.70,+0.076
+derived_S3abest,-5.81,1.50,1.50,+0.000
+derived_S3abest,-4.40,1.32,1.34,+0.015
+derived_S3abest,-2.99,1.50,1.16,-0.227
