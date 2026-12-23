@@ -349,3 +349,20 @@ One dated entry per daily session: mode, idea, what was done, result in one line
   - No kill clause hit.
 - **Next experiment:** read the Ben Shalom SI for the Fig. 2b temperature and any base-T I_c data on the L 0.25 µm device, to settle direct vs composite. Then the owed targeted novelty search → `NOVELTY-<date>.md`. Kill clause 3 clock: closed (data found).
 - **Environment note:** the device clone went to $HOME/work. Digitisation and analysis ran in the cloud workspace on a fresh clone, because the screenshots land there. src and the 12-21 outputs are unchanged. The commits were moved to the device clone as a git bundle and pushed from there.
+
+## 2026-12-23 (Wed) — EXECUTE — I12
+- **Mode decision:** Wednesday (IST), two ideas live (I9 new, I12 running), so EXECUTE. I12 was picked as planned on 12-22: it has the most progress, and its next step (the SI read) was unblocked. I9 waits.
+- **Done:**
+  - Read the full Ben Shalom 2016 text (arXiv:1504.03286v2, 20 pp.) in the built-in browser. The text layer was extracted with pdf.js, because the PDF viewer would not accept clicks or page jumps.
+  - I12 experiment 3, `fp_amplitude_ratio.py`. It tests the paper's two untested quantitative statements against the unchanged 12-21 model and the 12-22 digitised data: (i) hole-side I_c and R_n oscillate in antiphase, with the I_c amplitude ≈ 3× the R_n amplitude; (ii) SI contact transmission Tr ≈ 0.82 on the electron side and ≈ 0.3 on the hole side.
+  - Validation: synthetic amplitude ratio 3.0006 vs 3. PASS. The absolute-amplitude part of the check, first written at 2 %, is −2.3 % from a common detrend bias. The criterion was narrowed to the ratio, and this is recorded in the RESULT.
+  - Wrote the owed `NOVELTY-2026-12-23.md` (3 searches, 1 fetch).
+- **Result:**
+  - The SI cannot settle the direct-vs-composite split. The Fig. 2b temperature is not stated, and there is no further hole-side I_c for this device.
+  - Δ is 1.09 meV, not the 1.5 meV used so far. Ratios are unchanged; the absolute I_c deficit becomes 11–25×.
+  - Antiphase is reproduced, and the I_c FP amplitude matches within 6 % (abrupt step −80 %). The I_c/R_n amplitude ratio is 1.5 vs ≈ 3, about 2× low, but the R_n data are at 20 K and the model is at T = 0.
+  - Hole-side Tr: model 0.40–0.47 vs SI 0.3 (abrupt step 0.70–0.73).
+  - Novelty: not killed. The closest work is Park 2018 (hand-set U, I_c(T) fit). The normal-state R_n asymmetry alone is in the Hannes 2011 class, so the wedge is now the supercurrent.
+  - Metric (a) cannot be decided on this paper as written: data cover only 3 of 6 densities. Re-scoping it is Harsh's call.
+- **Next experiment:** model R_n at 20 K. Thermally average the energy-resolved transfer-matrix conductance on the same profile, then compare a like-for-like A(I_c)/A(R_n) with the data's 3.85 and the paper's ≈ 3. Validation: the T → 0 limit reproduces the 12-21 R_N.
+- **Environment note:** the clone is in $HOME/work. Everything ran in the device VM (numpy only). The PDF text was read in the built-in browser.
