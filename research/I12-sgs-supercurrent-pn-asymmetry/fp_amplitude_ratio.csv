@@ -1,0 +1,10 @@
+# Hole-side FP oscillation amplitude of I_c vs R_n (-12...-1.5 V). Published target: ratio ~3, antiphase
+# (Ben Shalom et al., Nat. Phys. 12, 318 (2016), arXiv:1504.03286v2, main text p. 4). Rows 1-2: validation.
+# columns for validation rows: set, case, got, expected, rel_err; for others: set, A_Ic, A_Rn, ratio, corr
+validation,a=0.1,0.06305,0.06455,-0.0231
+validation,a=0.3,0.18920,0.19364,-0.0229
+validation,ratio,3.00061,3,+0.00020,PASS
+data_Fig2b_Fig1b,0.11259,0.02922,3.853,-0.852
+derived_srcNb,0.10616,0.06933,1.531,-0.932
+step_derived_srcNb,0.02263,0.02179,1.038,-0.976
+derived_S3abest,0.09319,0.05850,1.593,-0.940
