@@ -366,3 +366,11 @@ One dated entry per daily session: mode, idea, what was done, result in one line
   - Metric (a) cannot be decided on this paper as written: data cover only 3 of 6 densities. Re-scoping it is Harsh's call.
 - **Next experiment:** model R_n at 20 K. Thermally average the energy-resolved transfer-matrix conductance on the same profile, then compare a like-for-like A(I_c)/A(R_n) with the data's 3.85 and the paper's ≈ 3. Validation: the T → 0 limit reproduces the 12-21 R_N.
 - **Environment note:** the clone is in $HOME/work. Everything ran in the device VM (numpy only). The PDF text was read in the built-in browser.
+
+## 2026-12-24 (Thu) — EXECUTE — I12
+- **Mode decision:** Thursday (IST), two ideas live (I9 new, I12 running), so EXECUTE. I12 was picked as planned on 12-23: it has the most progress, and its next step (the 20 K R_n amplitude) was unblocked. I9 waits.
+- **Done:** I12 experiment 4, `thermal_rn_amplitude.py`. It thermally averages the 12-21 energy-resolved transfer-matrix conductance at 20 K, the Fig. 1b temperature, on the same I11 profile (both U_c levels, nothing refitted). It then recomputes the 12-23 hole-side FP amplitude ratio A(I_c)/A(R_n) like for like.
+  - Validation: the T = 0.01 K average vs the 12-21 R_N gives max rel err 2.4e-4 against a 1e-4 criterion → **FAIL as written; the criterion was not loosened.** The cause is the 12-21 3001-point k_y quadrature: a 12001-point rerun shows that the 12-21 R_N itself carries noise of up to 3.4e-3. The headline ratio is converged (4.41 → 4.42).
+- **Result:** at matched temperature the no-refit model gives **A(I_c)/A(R_n) = 4.41 vs data 3.85 (+15 %; paper "≈ 3")**, and antiphase is kept. The 12-23 "2× low" was the temperature mismatch. The S3a-best U_c overshoots (5.82). The absolute hole-side R_n is still 0.66× the data. Metrics (b), (c) still MET; (a) still Harsh's call; no kill.
+- **Next experiment:** read the Amet 2016 SI (MoRe) for a second both-branch I_c(V_g) dataset with known L, and test metric (a) there with no refit. If there is none, the next EXECUTE day goes to I9 (`run_bm_vstar_window.py`).
+- **Environment note:** the clone is in $HOME/work. scipy was pip-installed in the device VM, and everything ran there: 60 s on 4 processes, plus 80 s for the k_y check. Background jobs are killed when the shell call ends, so runs must finish inside one call.
