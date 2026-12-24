@@ -1,0 +1,12 @@
+model derived_srcNb: U_c = 0.4641 V, device CNP -2.593 V
+  profiles solved at 0 s
+  done derived_srcNb at 80 s
+VALIDATION T = 0.01 K thermal average vs 12-21 T = 0 R_N at 5 gate voltages: max rel err 3.42e-03 -> FAIL
+  derived_srcNb: mean hole-side R_n 20 K model 138.8 Ohm vs data 211.0 Ohm
+
+Hole-side FP amplitude, -12...-1.5 V (12-23 measure)
+set                                        A(Ic)   A(Rn)  ratio   corr
+data (Fig. 2b I_c, Fig. 1b R_n 20 K)      0.1126  0.0292   3.85  -0.85
+derived_srcNb, R_n T=0                    0.1062  0.0693   1.53  -0.93
+derived_srcNb, R_n 20 K                   0.1062  0.0240   4.42  -0.78
+total 80 s

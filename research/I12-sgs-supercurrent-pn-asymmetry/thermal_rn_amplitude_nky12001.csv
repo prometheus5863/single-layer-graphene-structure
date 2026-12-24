@@ -1,0 +1,6 @@
+# Hole-side FP amplitude ratio, model R_n at 20 K (thermal average) vs T = 0; I_c model T = 0 (12-21).
+# Target: Ben Shalom et al., Nat. Phys. 12, 318 (2016), arXiv:1504.03286v2: ratio 'roughly 3', antiphase; digitised 3.85.
+set,A_Ic,A_Rn,ratio,corr
+"data (Fig. 2b I_c, Fig. 1b R_n 20 K)",0.11258972909481471,0.02922296125861763,3.85278302559474,-0.8516974748496549
+"derived_srcNb, R_n T=0",0.10616396015594999,0.06932936503626595,1.5312986077460249,-0.9323073742690207
+"derived_srcNb, R_n 20 K",0.10616396015594999,0.02404203110990031,4.415765027116721,-0.7754226660076927
