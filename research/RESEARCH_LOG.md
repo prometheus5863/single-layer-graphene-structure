@@ -374,3 +374,17 @@ One dated entry per daily session: mode, idea, what was done, result in one line
 - **Result:** at matched temperature the no-refit model gives **A(I_c)/A(R_n) = 4.41 vs data 3.85 (+15 %; paper "≈ 3")**, and antiphase is kept. The 12-23 "2× low" was the temperature mismatch. The S3a-best U_c overshoots (5.82). The absolute hole-side R_n is still 0.66× the data. Metrics (b), (c) still MET; (a) still Harsh's call; no kill.
 - **Next experiment:** read the Amet 2016 SI (MoRe) for a second both-branch I_c(V_g) dataset with known L, and test metric (a) there with no refit. If there is none, the next EXECUTE day goes to I9 (`run_bm_vstar_window.py`).
 - **Environment note:** the clone is in $HOME/work. scipy was pip-installed in the device VM, and everything ran there: 60 s on 4 processes, plus 80 s for the k_y check. Background jobs are killed when the shell call ends, so runs must finish inside one call.
+
+## 2026-12-25 (Fri) — EXECUTE — I12
+- **Mode decision:** Friday (IST), two ideas live (I9 new, I12 running), so EXECUTE. I12 was picked as planned on 12-24: it has the most progress, and its next step (the Amet 2016 SI) was unblocked. The second dataset was found, so I9 waits again.
+- **Done:** I12 experiment 5.
+  - Read Amet et al. 2016 (arXiv:1512.09083, main text and SI) via pdf.js in the built-in browser. SI Fig. S2a has I_S(V_G) on both branches for J3 (MoRe, L 0.65 µm, 1.8 K). It was digitised from a scale-4 render, 265 columns, into `amet2016_figS2a_IS_digitised.csv`.
+  - The printed tick labels are inconsistent on both axes. x was read as 2 V/tick, and y does not enter any ratio.
+  - `amet_j3_ic_ratio.py` runs the unchanged I11 solver and the I12 experiment-1 chain at L 0.65 µm, at the src W-rule Mo and Re levels and two C_g values, with no refit.
+  - Validation: uniform sheet at the new C_g, max rel err 1.0e-9. PASS.
+- **Result:** the data ratio I_S(−)/I_S(+) is 0.17–0.18. The derived model is high by 1.2–1.3× at the Mo level (**6/6 within 30 %**) and 1.25–1.38× at Re (3/6). The abrupt step is 5× off.
+  - Metric (a) is met at the Mo end of the bracket only. (c) is met, and kill 2 is not hit.
+  - On MoRe the FP cavity is wrong again: model 0.65 µm vs data 0.49 µm, the same failure as I11's Calado kill. The model CNP shift is also 3–6× too small.
+  - The idea is not marked PAPER-READY, because the bracket dependence is Harsh's call.
+- **Next experiment:** a pre-declared single MoRe level: the atomic-fraction-weighted W = 4.72 eV for 50/50 wt %. Rerun J3 at that level and report metric (a) there. Then the Nanda 2017 SI novelty read.
+- **Environment note:** the clone is in $HOME/work. scipy and matplotlib were pip-installed in the device VM, and everything ran there (≈ 20 s per level). The browser crop PNG could not be committed (no shell route to arxiv, and the base64 was too large to move), so the render recipe is in the CSV header. A pdf.js render in the hidden pane hung with intent 'display' and took the desktop app down once. intent 'print' works.
