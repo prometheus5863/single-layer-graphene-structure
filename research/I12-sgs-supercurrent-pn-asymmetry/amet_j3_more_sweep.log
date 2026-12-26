@@ -1,0 +1,6 @@
+pre-declared level: x_Mo 0.6599, W 4.7224 eV
+MoRe50wt (cgnom): W 4.722421205215536 eV, n_c +9.234e+12 cm^-2, U_c 0.3545 V; C_g 6.70e+10 cm^-2/V, d 321.7 nm; 210 sheet nodes; model device CNP -0.432 V
+wrote amet_j3_sweep_MoRe50wt_cgnom.csv (236 points)
+pre-declared level: x_Mo 0.6599, W 4.7224 eV
+MoRe50wt (cg50): W 4.722421205215536 eV, n_c +9.234e+12 cm^-2, U_c 0.3545 V; C_g 5.00e+10 cm^-2/V, d 431.1 nm; 210 sheet nodes; model device CNP -0.615 V
+wrote amet_j3_sweep_MoRe50wt_cg50.csv (236 points)

@@ -1,0 +1,5 @@
+MoRe50wt  cgnom U_c 0.3545 V: model 0.227 0.220 0.216 0.223 0.215 0.222 | m/d 1.21-1.32, within 30 % 5/6, off>2x 0/6, RMS log 0.230, CNP -0.43 V, hole dk_F 4.81e+06 m^-1
+MoRe50wt  cg50  U_c 0.3545 V: model 0.230 0.224 0.211 0.223 0.220 0.217 | m/d 1.19-1.33, within 30 % 4/6, off>2x 0/6, RMS log 0.232, CNP -0.62 V, hole dk_F 4.86e+06 m^-1
+Mo        cgnom U_c 0.3893 V: model 0.222 0.213 0.214 0.218 0.215 0.220 | m/d 1.17-1.29, within 30 % 6/6, off>2x 0/6, RMS log 0.215, CNP -0.47 V, hole dk_F 4.79e+06 m^-1
+Re        cgnom U_c 0.2757 V: model 0.233 0.229 0.227 0.222 0.230 0.227 | m/d 1.25-1.38, within 30 % 3/6, off>2x 0/6, RMS log 0.264, CNP -0.34 V, hole dk_F 4.78e+06 m^-1
+data      : 0.185 0.182 0.171 0.168 0.166 0.182
