@@ -388,3 +388,16 @@ One dated entry per daily session: mode, idea, what was done, result in one line
   - The idea is not marked PAPER-READY, because the bracket dependence is Harsh's call.
 - **Next experiment:** a pre-declared single MoRe level: the atomic-fraction-weighted W = 4.72 eV for 50/50 wt %. Rerun J3 at that level and report metric (a) there. Then the Nanda 2017 SI novelty read.
 - **Environment note:** the clone is in $HOME/work. scipy and matplotlib were pip-installed in the device VM, and everything ran there (≈ 20 s per level). The browser crop PNG could not be committed (no shell route to arxiv, and the base64 was too large to move), so the render recipe is in the CSV header. A pdf.js render in the hidden pane hung with intent 'display' and took the desktop app down once. intent 'print' works.
+
+## 2026-12-26 (Sat) — EXECUTE — I12
+- **Mode decision:** Saturday (IST), two ideas live (I9 new, I12 running), so EXECUTE. I12 was picked as planned on 12-25: it has the most progress, and its step (the pre-declared single MoRe level) was unblocked.
+- **Done:**
+  - I12 experiment 6, `amet_j3_more_level.py`. It ran Amet J3 at the level pre-declared on 12-25: 50/50 wt % MoRe, x_Mo 0.660, W 4.722 eV, U_c 0.3545 V. The 12-25 chain was imported unchanged, nothing was refitted, and the 12-25 files were left untouched.
+  - Validation: x_Mo = 1 reproduces the 12-25 Mo sweep exactly (rel err 0). PASS.
+  - The owed Nanda 2017 SI read (ar5iv, three WebFetch windows) went into `NOVELTY-2026-12-26.md`.
+- **Result:** at the single pre-declared level the p/n I_c ratio comes out 1.21–1.32× the data, 5/6 within 30 %. **Metric (a) is met** (4/6 in the C_g sensitivity run).
+  - (b) is met on Nb (Ben Shalom) and missed on MoRe (FP cavity 25 % off). (c) is met on both.
+  - Nanda uses a hand-set U_n of 350 meV and a fitted L*, and does not compute I_c(V_g), so the kill is not hit.
+  - **I12 → PAPER-READY.** Five caveats for Harsh are listed in RESULT-2026-12-26 §3.
+- **Next experiment:** promotion and write-up are Harsh's call. In the loop: the cited-by novelty pass on Hannes 2011, then EXECUTE moves to I9 (`run_bm_vstar_window.py`). Tomorrow is Sunday, so FORGE: with I12 no longer LIVE, only I9 stays LIVE.
+- **Environment note:** the clone is in $HOME/work. scipy and matplotlib had to be pip-installed again in the device VM. The runs took ≈ 20 s per sweep. The Nanda SI came via WebFetch of ar5iv, so no browser was needed.
