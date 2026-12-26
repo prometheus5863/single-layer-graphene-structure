@@ -1,0 +1,2 @@
+check,rel_err_cnp,rel_err_SI,criterion,result
+x_Mo=1 reproduces 12-25 Mo cgnom first point,0.0,0.0,1e-09,PASS

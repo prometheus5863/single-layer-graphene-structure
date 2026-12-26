@@ -1,0 +1,1 @@
+VALIDATION x_Mo = 1 limit vs 12-25 Mo/cgnom sweep: CNP -0.472073505 vs -0.472073505 (rel 0.0e+00); S_I(dV -5) 4.149658996e+07 vs 4.149658996e+07 (rel 0.0e+00) -> PASS
