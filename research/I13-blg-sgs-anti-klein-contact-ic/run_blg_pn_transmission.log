@@ -1,0 +1,30 @@
+VALIDATION sharp BLG step +0.01 -> -0.01 eV, k_y = 0: T = 1.821e-30 (prop. channels in: 1) -> PASS
+VALIDATION sharp BLG step +0.034 -> -0.034 eV, k_y = 0: T = 7.441e-31 (prop. channels in: 1) -> PASS
+VALIDATION sharp BLG step +0.1 -> -0.1 eV, k_y = 0: T = 4.004e-31 (prop. channels in: 1) -> PASS
+VALIDATION sharp BLG step +0.2 -> -0.2 eV, k_y = 0: T = 4.411e-32 (prop. channels in: 1) -> PASS
+VALIDATION overall: PASS (Katsnelson 2006 anti-Klein, T < 1e-8)
+  check (not validation): uniform sheet T = [1.0, 1.0, 1.0, 1.0, 1.0] (expect 1 for open channels)
+  n=0.5e12 w=   0 nm kFw=   0.0: T(0) BLG 6.425e-32 ML 1.0000 | G/Gball BLG 0.1999 ML 0.6667 | ky FWHM/kF BLG 0.577 ML 0.706
+  n=0.5e12 w=   2 nm kFw=   0.3: T(0) BLG 1.200e-31 ML 1.0000 | G/Gball BLG 0.2000 ML 0.6638 | ky FWHM/kF BLG 0.577 ML 0.702
+  n=0.5e12 w=   5 nm kFw=   0.6: T(0) BLG 8.434e-31 ML 1.0000 | G/Gball BLG 0.1997 ML 0.6498 | ky FWHM/kF BLG 0.572 ML 0.684
+  n=0.5e12 w=  10 nm kFw=   1.3: T(0) BLG 1.796e-30 ML 1.0000 | G/Gball BLG 0.1978 ML 0.6058 | ky FWHM/kF BLG 0.556 ML 0.624
+  n=0.5e12 w=  20 nm kFw=   2.5: T(0) BLG 2.129e-30 ML 1.0000 | G/Gball BLG 0.1906 ML 0.4908 | ky FWHM/kF BLG 0.506 ML 0.477
+  n=0.5e12 w=  40 nm kFw=   5.0: T(0) BLG 6.541e-33 ML 1.0000 | G/Gball BLG 0.1852 ML 0.3279 | ky FWHM/kF BLG 0.411 ML 0.305
+  n=0.5e12 w=  80 nm kFw=  10.0: T(0) BLG 2.800e-30 ML 1.0000 | G/Gball BLG 0.1830 ML 0.2196 | ky FWHM/kF BLG 0.332 ML 0.205
+  n=0.5e12 w= 160 nm kFw=  20.1: T(0) BLG 3.374e-30 ML 1.0000 | G/Gball BLG 0.1390 ML 0.1574 | ky FWHM/kF BLG 0.262 ML 0.146
+  n=1.0e12 w=   0 nm kFw=   0.0: T(0) BLG 8.789e-31 ML 1.0000 | G/Gball BLG 0.2102 ML 0.6667 | ky FWHM/kF BLG 0.576 ML 0.706
+  n=1.0e12 w=   2 nm kFw=   0.4: T(0) BLG 1.030e-30 ML 1.0000 | G/Gball BLG 0.2102 ML 0.6610 | ky FWHM/kF BLG 0.575 ML 0.699
+  n=1.0e12 w=   5 nm kFw=   0.9: T(0) BLG 2.338e-31 ML 1.0000 | G/Gball BLG 0.2093 ML 0.6340 | ky FWHM/kF BLG 0.565 ML 0.662
+  n=1.0e12 w=  10 nm kFw=   1.8: T(0) BLG 1.012e-31 ML 1.0000 | G/Gball BLG 0.2045 ML 0.5589 | ky FWHM/kF BLG 0.536 ML 0.562
+  n=1.0e12 w=  20 nm kFw=   3.5: T(0) BLG 1.403e-30 ML 1.0000 | G/Gball BLG 0.1929 ML 0.4085 | ky FWHM/kF BLG 0.460 ML 0.385
+  n=1.0e12 w=  40 nm kFw=   7.1: T(0) BLG 1.544e-30 ML 1.0000 | G/Gball BLG 0.1957 ML 0.2633 | ky FWHM/kF BLG 0.364 ML 0.244
+  n=1.0e12 w=  80 nm kFw=  14.2: T(0) BLG 4.860e-31 ML 1.0000 | G/Gball BLG 0.1464 ML 0.1891 | ky FWHM/kF BLG 0.289 ML 0.177
+  n=1.0e12 w= 160 nm kFw=  28.4: T(0) BLG 2.072e-30 ML 1.0000 | G/Gball BLG 0.1216 ML 0.1332 | ky FWHM/kF BLG 0.227 ML 0.125
+  n=3.0e12 w=   0 nm kFw=   0.0: T(0) BLG 5.344e-30 ML 1.0000 | G/Gball BLG 0.2459 ML 0.6667 | ky FWHM/kF BLG 0.574 ML 0.706
+  n=3.0e12 w=   2 nm kFw=   0.6: T(0) BLG 6.200e-30 ML 1.0000 | G/Gball BLG 0.2452 ML 0.6500 | ky FWHM/kF BLG 0.567 ML 0.684
+  n=3.0e12 w=   5 nm kFw=   1.5: T(0) BLG 9.862e-31 ML 1.0000 | G/Gball BLG 0.2393 ML 0.5807 | ky FWHM/kF BLG 0.539 ML 0.591
+  n=3.0e12 w=  10 nm kFw=   3.1: T(0) BLG 3.485e-31 ML 1.0000 | G/Gball BLG 0.2226 ML 0.4434 | ky FWHM/kF BLG 0.472 ML 0.424
+  n=3.0e12 w=  20 nm kFw=   6.1: T(0) BLG 2.840e-31 ML 1.0000 | G/Gball BLG 0.2071 ML 0.2876 | ky FWHM/kF BLG 0.372 ML 0.266
+  n=3.0e12 w=  40 nm kFw=  12.3: T(0) BLG 1.652e-32 ML 1.0000 | G/Gball BLG 0.1660 ML 0.2012 | ky FWHM/kF BLG 0.297 ML 0.189
+  n=3.0e12 w=  80 nm kFw=  24.6: T(0) BLG 1.250e-31 ML 1.0000 | G/Gball BLG 0.1237 ML 0.1425 | ky FWHM/kF BLG 0.232 ML 0.134
+  n=3.0e12 w= 160 nm kFw=  49.1: T(0) BLG 3.730e-31 ML 1.0000 | G/Gball BLG 0.0985 ML 0.1008 | ky FWHM/kF BLG 0.184 ML 0.094
