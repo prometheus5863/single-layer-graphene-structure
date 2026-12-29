@@ -408,3 +408,17 @@ One dated entry per daily session: mode, idea, what was done, result in one line
 - **Result:** **I13 is LIVE** (status new). It takes the I11 → I12 chain, which met its metrics on monolayer Nb and MoRe data, to Bernal bilayer, where anti-Klein tunnelling at the contact pn junctions should change the p/n I_c ratio. Prior art hand-sets BLG contact doping (Du: n⁰_M from CNP peaks) or has electron-side data only (Sharma). The main risk is data: Du's thesis Figs. 4.13/4.18 are the only both-polarity BLG lead found so far.
 - **Next experiment:** EXECUTE 12-29, I13 day 1: `run_blg_pn_transmission.py`, with the 4-band transfer matrix validated on the sharp-step anti-Klein limit (k_y = 0 → T = 0), then the BLG-DOS TF-Poisson profile on Du's geometry. In parallel, read the rest of Du's thesis (offset 100000) for the Ch. 4 supercurrent figures. I9 `run_bm_vstar_window.py` is the standing alternative.
 - **Environment note:** the clone went to $HOME/work. No computation was needed today.
+
+## 2026-12-29 (Tue) — EXECUTE — I13
+- **Mode decision:** Tuesday (IST), two ideas live (I9 new, I13 new), so EXECUTE. I13 was picked as planned on 12-28: both ideas had 0 days, and I13's first step reuses the validated I11/I12 chain with an exact validation. I9 waits.
+- **Done:** I13 experiment 1, `run_blg_pn_transmission.py`.
+  - It is a 4-band BLG (γ0, γ1 = 0.381 eV) transmission through piecewise-constant slabs, composed by a Redheffer S-matrix so wide evanescent regions stay stable.
+  - The monolayer runs through the same S-matrix code. I12's transfer-matrix product was not reused: it lost digits at k_F w ≈ 50 (0.187 vs the Cheianov–Fal'ko 0.101 on the first run; 0.1008 after the fix).
+  - Validation: sharp symmetric step, k_y = 0 → T < 1e-29 at 4 energies (criterion 1e-8). PASS (Katsnelson 2006 anti-Klein).
+  - Sweep: symmetric linear pn, |n| 0.5/1/3 ×10¹² cm⁻², w 0–160 nm, BLG vs ML at the same k_F.
+- **Result:**
+  - Normal incidence stays fully blocked at every width, so smoothing does not open the window FORGE mechanism 1 expected (for layer-symmetric V).
+  - The BLG/ML pn conductance is 0.30–0.41 at k_F w ≤ 1.5 and rises to 0.77–0.98 at k_F w ≥ 14. The anti-Klein penalty matters only for short contact tails like I11's (k_F w ≈ 1–3).
+  - No metric moved, because no BLG data have been read yet. Kill clause (3): 1 of 3 days used.
+- **Next experiment:** data first. Read the rest of Du 2015 thesis Ch. 4 (Figs. 4.13 and 4.18) and digitise any both-polarity I_c or I_cR_n with known L, with the Ti and Al contact levels pre-declared before reading. Then the BLG-DOS TF-Poisson profile on Du's geometry, whose pn width sets the penalty.
+- **Environment note:** the clone is in $HOME/work. scipy and matplotlib were pip-installed in the device VM again, and everything ran there (< 1 min). No web access was needed.
