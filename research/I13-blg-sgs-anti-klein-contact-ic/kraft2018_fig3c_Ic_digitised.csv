@@ -1,0 +1,25 @@
+# Kraft, Mohrmann, Du et al., "Tailoring supercurrent confinement in graphene bilayer weak links", Nat. Commun. 9, 1722 (2018), doi:10.1038/s41467-018-04153-4, arXiv:1702.08773
+# Fig. 3c: critical current Ic vs back-gate voltage V_BG at V_SG = 0 (uniform 2D BLG weak link), base T ~25 mK, edge-contacted Ti/Al, L = 950 nm, W = 3.2 um,
+#   hBN(~35 nm)/BLG/hBN(~38 nm) on 20 nm Al2O3 back gate. Paper's own conversion: n ~ 4e12 cm^-2 at V_BG = 10 V.
+# Source image: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0da8/5928064/07518611b4fc/41467_2018_4153_Fig3_HTML.jpg (PMC5928064, 652x484 px), read 2026-12-30 in the built-in browser.
+# Digitised from red '+' marker centres (horizontal-arm rows) by canvas pixel scan (pixel coordinates below).
+# Calibration: y log axis, major ticks at rows 349 (10 uA), 372 (1), 395 (0.1), 418 (0.01), 441 (0.001) -> 23.0 px/decade; log10(Ic/uA) = -3 + (441 - y)/23.
+#   x axis: minor ticks at cols 154 (-2 V), 166.5 (-1), 179 (0), 192 (+1); labels 0 at 179, 10 at ~305.5 -> 12.6 px/V; V_BG = (x - 179)/12.6.
+# Resolution: 1 px = 0.043 dex in Ic (10 %), 0.08 V in V_BG. Points at -10 and +10 V are line ends (no separate marker arm resolved).
+x_px,y_px,V_BG_V,Ic_uA,note
+52,390,-10.08,0.165,line end at axis
+78,392,-8.02,0.135,marker
+103,395,-6.03,0.100,marker
+128,399.5,-4.05,0.0637,marker
+154,406,-1.98,0.0332,marker
+164.5,418,-1.15,0.0100,marker (arms at rows 417 and 419)
+167.5,437,-0.91,0.00149,marker near CNP
+181,434,0.16,0.00202,marker near CNP
+181.5,407,0.20,0.0300,marker
+186,392,0.56,0.135,marker
+192.5,385,1.07,0.272,marker
+204,377.5,1.98,0.577,marker
+230,371.5,4.05,1.05,marker
+255,369,6.03,1.35,marker
+280,366,8.02,1.82,marker
+305,366,10.0,1.82,line end (text: max 1.86 uA at V_BG = 10 V)
