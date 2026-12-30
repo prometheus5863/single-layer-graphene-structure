@@ -1,0 +1,20 @@
+VALIDATION digitised max 1.820 uA vs printed 1.86 uA: -0.0094 dex (crit 0.043) -> PASS
+V_CNP -0.37  |dV|  1.0 V (|n| ~ 0.4e12): I_c(h)/I_c(e) = 0.0925
+V_CNP -0.37  |dV|  2.0 V (|n| ~ 0.8e12): I_c(h)/I_c(e) = 0.0869
+V_CNP -0.37  |dV|  4.0 V (|n| ~ 1.6e12): I_c(h)/I_c(e) = 0.0737
+V_CNP -0.37  |dV|  6.0 V (|n| ~ 2.4e12): I_c(h)/I_c(e) = 0.0820
+V_CNP -0.37  |dV|  8.0 V (|n| ~ 3.2e12): I_c(h)/I_c(e) = 0.0814
+V_CNP -0.37  |dV|  9.5 V (|n| ~ 3.8e12): I_c(h)/I_c(e) = 0.0888
+V_CNP -0.90  |dV|  1.0 V (|n| ~ 0.4e12): I_c(h)/I_c(e) = nan
+V_CNP -0.90  |dV|  2.0 V (|n| ~ 0.8e12): I_c(h)/I_c(e) = 0.1591
+V_CNP -0.90  |dV|  4.0 V (|n| ~ 1.6e12): I_c(h)/I_c(e) = 0.0969
+V_CNP -0.90  |dV|  6.0 V (|n| ~ 2.4e12): I_c(h)/I_c(e) = 0.0950
+V_CNP -0.90  |dV|  8.0 V (|n| ~ 3.2e12): I_c(h)/I_c(e) = 0.0928
+V_CNP -0.90  |dV|  9.5 V (|n| ~ 3.8e12): I_c(h)/I_c(e) = nan
+V_CNP +0.16  |dV|  1.0 V (|n| ~ 0.4e12): I_c(h)/I_c(e) = nan
+V_CNP +0.16  |dV|  2.0 V (|n| ~ 0.8e12): I_c(h)/I_c(e) = 0.0446
+V_CNP +0.16  |dV|  4.0 V (|n| ~ 1.6e12): I_c(h)/I_c(e) = 0.0560
+V_CNP +0.16  |dV|  6.0 V (|n| ~ 2.4e12): I_c(h)/I_c(e) = 0.0696
+V_CNP +0.16  |dV|  8.0 V (|n| ~ 3.2e12): I_c(h)/I_c(e) = 0.0722
+V_CNP +0.16  |dV|  9.5 V (|n| ~ 3.8e12): I_c(h)/I_c(e) = 0.0844
+BLG measured ratio range (V_CNP -0.37): 0.074-0.092; ML measured (I12): 0.17-0.24 -> BLG/ML 0.31-0.54
