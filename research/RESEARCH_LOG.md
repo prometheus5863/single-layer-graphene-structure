@@ -422,3 +422,14 @@ One dated entry per daily session: mode, idea, what was done, result in one line
   - No metric moved, because no BLG data have been read yet. Kill clause (3): 1 of 3 days used.
 - **Next experiment:** data first. Read the rest of Du 2015 thesis Ch. 4 (Figs. 4.13 and 4.18) and digitise any both-polarity I_c or I_cR_n with known L, with the Ti and Al contact levels pre-declared before reading. Then the BLG-DOS TF-Poisson profile on Du's geometry, whose pn width sets the penalty.
 - **Environment note:** the clone is in $HOME/work. scipy and matplotlib were pip-installed in the device VM again, and everything ran there (< 1 min). No web access was needed.
+
+## 2026-12-30 (Wed) — EXECUTE — I13
+- **Mode decision:** Wednesday (IST), two ideas live (I9 new, I13 running), so EXECUTE. I13 picked: it has the most progress, and kill clause (3) (data within 3 EXECUTE days) was on day 2.
+- **Done:** I13 experiment 2.
+  - Contact levels were pre-declared and committed before any data were read: Ti 4.33 eV (src W-rule) primary, Al 4.28 eV as a sensitivity only.
+  - The rest of the Du 2015 thesis Ch. 4 was read via pdf.js in the built-in browser. The direct PDF URL triggers a download, and curl from the device VM got a proxy 403. Du's I_c covers nnnn/npnn only: there is no pppp value, so nothing hole-side can be digitised.
+  - Kraft et al., Nat. Commun. 9, 1722 (2018), Fig. 3c (BLG, Ti/Al, L 950 nm, both branches) was digitised from the PMC image by a canvas pixel scan → `kraft2018_fig3c_Ic_digitised.csv`, `kraft_ic_ratio.py`.
+  - Validation: digitised max 1.82 vs printed 1.86 µA (−0.009 dex). PASS.
+- **Result:** the measured BLG I_c(h)/I_c(e) is 0.07–0.09 at |ΔV| 1–9.5 V, against the monolayer's 0.17–0.24. That gives BLG/ML 0.31–0.54, in line with the 12-29 sharp-pn anti-Klein penalty (suggestive only). Kill clause (3) is cleared, and no metric has moved yet.
+- **Next experiment:** BLG-DOS TF-Poisson profile on Kraft's geometry at Ti 4.33 eV → 4-band transmission → short-junction I_c ratio. Metric (a) vs the Kraft CSV; nulls are the ML chain and an abrupt BLG step.
+- **Environment note:** the clone is in $HOME/work; matplotlib was pip-installed in the device VM. KIT PDF text came via in-page fetch plus pdf.js from jsdelivr. No figure image was committed (it could not be moved from the browser to the VM); the source URL and pixel calibration are in the CSV header.
