@@ -433,3 +433,13 @@ One dated entry per daily session: mode, idea, what was done, result in one line
 - **Result:** the measured BLG I_c(h)/I_c(e) is 0.07–0.09 at |ΔV| 1–9.5 V, against the monolayer's 0.17–0.24. That gives BLG/ML 0.31–0.54, in line with the 12-29 sharp-pn anti-Klein penalty (suggestive only). Kill clause (3) is cleared, and no metric has moved yet.
 - **Next experiment:** BLG-DOS TF-Poisson profile on Kraft's geometry at Ti 4.33 eV → 4-band transmission → short-junction I_c ratio. Metric (a) vs the Kraft CSV; nulls are the ML chain and an abrupt BLG step.
 - **Environment note:** the clone is in $HOME/work; matplotlib was pip-installed in the device VM. KIT PDF text came via in-page fetch plus pdf.js from jsdelivr. No figure image was committed (it could not be moved from the browser to the VM); the source URL and pixel calibration are in the CSV header.
+
+## 2027-01-01 (Fri) — EXECUTE — I13
+- **Mode decision:** Friday (IST), two ideas live (I9 new, I13 running), so EXECUTE. I13 picked as planned on 12-30: it has the most progress, and its step (the BLG chain on Kraft's geometry) was unblocked. No run on 12-31, so no entry that day.
+- **Done:** I13 experiment 3, `run_blg_kraft_ic_chain.py`.
+  - The I11 LongDevice at Kraft's L 950 nm, C_g 4e11 cm⁻²/V (Kraft's own conversion), d 53.9 nm. BLG Thomas–Fermi sheet (low-energy 4-band density). Pre-declared Ti level: src n_c +1.535e13 cm⁻², U_c 0.305 V; Al as sensitivity.
+  - Then the I13 exp-1 4-band transmission → I12 short-junction I_c, gate zero B, 0.5 V window mean. Nulls: ML chain and abrupt BLG step. Nothing refitted.
+  - Validation: uniform BLG sheet with walls at φ_inf, max rel err 4.5e-9. PASS.
+- **Result:** the BLG chain gives I_c(h)/I_c(e) 0.13–0.17 against Kraft's 0.07–0.09, **1.5–1.8× high at 6/6 densities**. Metric (a) is not met (0/6 within 30 %), kill 2 is not hit (0/6 > 2×), and **metric (c) is met** (RMS log 0.21 vs 0.33 abrupt step, 0.51 ML chain). Model CNP shift is 10× too small (−0.03 vs −0.37 V).
+- **Next experiment:** add back-gate layer asymmetry u(x) (McCann 2006 single-gate rule, pre-declared before running) to the 4-band transmission and rerun the Ti chain. If still ≥ 1.3× at ≥ 3 densities, I13 stands at (c)-only and the stop/continue call is Harsh's.
+- **Environment note:** the clone is in $HOME/work. scipy and matplotlib were pip-installed in the device VM again. Each level ran in ≈ 90 s on 4 processes. No web access was needed.
