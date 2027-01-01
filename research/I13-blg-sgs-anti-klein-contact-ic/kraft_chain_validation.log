@@ -1,0 +1,4 @@
+  V_g -6.0: uniform BLG sheet n -2.3715e+12 cm^-2, max rel err 4.47e-09
+  V_g -1.0: uniform BLG sheet n -3.9456e+11 cm^-2, max rel err 4.47e-09
+  V_g +4.0: uniform BLG sheet n +1.5800e+12 cm^-2, max rel err 4.47e-09
+VALIDATION BLG uniform sheet (walls at phi_inf), L 950 nm, d 53.9 nm, 286 sheet nodes: max rel err 4.47e-09 (crit 1e-6) -> PASS
