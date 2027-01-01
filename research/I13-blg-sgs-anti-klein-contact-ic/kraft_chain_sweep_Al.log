@@ -1,0 +1,5 @@
+Al BLG: n_c +1.6136e+13 cm^-2, U_c 0.3154 V, model device CNP -0.033 V
+  120 transmission points done, 71 s
+Al ML: n_c +1.6136e+13 cm^-2, U_c 0.4686 V, model device CNP -0.052 V
+  60 transmission points done, 89 s
+wrote kraft_chain_sweep_Al.csv

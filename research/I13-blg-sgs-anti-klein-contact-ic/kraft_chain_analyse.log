@@ -1,0 +1,8 @@
+Ti BLG : ratio [0.168 0.141 0.127 0.127 0.13  0.131]  model/data 1.48-1.82  within 30 %: 0/6  off > 2x: 0/6  RMS log10 0.213
+Ti ML  : ratio [0.223 0.232 0.263 0.286 0.304 0.312]  model/data 2.41-3.74  within 30 %: 0/6  off > 2x: 6/6  RMS log10 0.509
+Ti step: ratio [0.184 0.179 0.177 0.179 0.178 0.18 ]  model/data 1.99-2.40  within 30 %: 0/6  off > 2x: 5/6  RMS log10 0.331
+Al BLG : ratio [0.168 0.146 0.13  0.129 0.131 0.132]  model/data 1.49-1.82  within 30 %: 0/6  off > 2x: 0/6  RMS log10 0.219
+Al ML  : ratio [0.224 0.231 0.259 0.282 0.299 0.309]  model/data 2.42-3.67  within 30 %: 0/6  off > 2x: 6/6  RMS log10 0.504
+Al step: ratio [0.186 0.182 0.181 0.182 0.181 0.183]  model/data 2.01-2.45  within 30 %: 0/6  off > 2x: 6/6  RMS log10 0.338
+Ti BLG vs data at V_CNP -0.90: |dV| 2: 0.88, |dV| 4: 1.31, |dV| 6: 1.34, |dV| 8: 1.40
+Ti BLG vs data at V_CNP +0.16: |dV| 2: 3.15, |dV| 4: 2.26, |dV| 6: 1.83, |dV| 8: 1.80, |dV| 9.5: 1.55

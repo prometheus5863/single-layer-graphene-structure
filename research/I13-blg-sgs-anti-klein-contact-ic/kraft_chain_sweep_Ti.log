@@ -1,0 +1,9 @@
+Ti BLG: n_c +1.5353e+13 cm^-2, U_c 0.3047 V, model device CNP -0.032 V
+  120 transmission points done, 69 s
+Ti ML: n_c +1.5353e+13 cm^-2, U_c 0.4571 V, model device CNP -0.050 V
+  60 transmission points done, 87 s
+wrote kraft_chain_sweep_Ti.csv
+
+real	1m27.114s
+user	5m42.068s
+sys	0m0.312s
