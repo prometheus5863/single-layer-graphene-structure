@@ -1,0 +1,4 @@
+Ti BLG eps_r 2: U_c 0.3047 V, model device CNP -0.032 V
+  120 points, 76 s; wrote asym_sweep_epsr2.csv
+302.87user 0.26system 1:16.92elapsed 394%CPU (0avgtext+0avgdata 209180maxresident)k
+0inputs+40outputs (0major+107011minor)pagefaults 0swaps

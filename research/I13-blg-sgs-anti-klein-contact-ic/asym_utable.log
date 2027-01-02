@@ -1,0 +1,5 @@
+/sessions/rcw-01bqqmutnwzrgawnkycxer23/work/single-layer-graphene-structure/research/I13-blg-sgs-anti-klein-contact-ic/run_blg_asym_kraft_chain.py:136: DeprecationWarning: `trapz` is deprecated. Use `trapezoid` instead, or one of the numerical integration functions in `scipy.integrate`.
+  return c * np.trapz(f_n * KG, KG), c * np.trapz(f_far * KG, KG)
+eps_r 1: u(1e12) 0.0147 eV, u(2e12) 0.0323, u(4e12) 0.0677; gap(4e12) 66.6 meV; u/(K n/2) at 1e12 0.485
+eps_r 2: u(1e12) 0.0099 eV, u(2e12) 0.0211, u(4e12) 0.0435; gap(4e12) 43.2 meV; u/(K n/2) at 1e12 0.653
+  cutoff check (not validation): u(2e12, eps_r 1) at 2 eV cutoff 0.03272 vs 3 eV 0.03226 (rel 1.4e-02)
