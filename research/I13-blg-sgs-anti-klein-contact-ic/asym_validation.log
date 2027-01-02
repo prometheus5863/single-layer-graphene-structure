@@ -1,0 +1,6 @@
+  u 0.02 eV: propagation threshold 0.009986251 eV vs exact u g1/(2 sqrt(u^2+g1^2)) 0.009986251 eV, rel err 0.0e+00
+  u 0.05 eV: propagation threshold 0.024787463 eV vs exact u g1/(2 sqrt(u^2+g1^2)) 0.024787463 eV, rel err 3.3e-16
+  u 0.10 eV: propagation threshold 0.048361938 eV vs exact u g1/(2 sqrt(u^2+g1^2)) 0.048361938 eV, rel err 1.1e-15
+  u 0.20 eV: propagation threshold 0.088542181 eV vs exact u g1/(2 sqrt(u^2+g1^2)) 0.088542181 eV, rel err 4.6e-15
+VALIDATION gapped-BLG band edge: max rel err 4.6e-15 (crit 1e-6) -> PASS
+  check (not validation): u = 0 vs exp-1 transmission, max |dT| 0.0e+00
