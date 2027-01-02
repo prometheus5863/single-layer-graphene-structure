@@ -443,3 +443,14 @@ One dated entry per daily session: mode, idea, what was done, result in one line
 - **Result:** the BLG chain gives I_c(h)/I_c(e) 0.13–0.17 against Kraft's 0.07–0.09, **1.5–1.8× high at 6/6 densities**. Metric (a) is not met (0/6 within 30 %), kill 2 is not hit (0/6 > 2×), and **metric (c) is met** (RMS log 0.21 vs 0.33 abrupt step, 0.51 ML chain). Model CNP shift is 10× too small (−0.03 vs −0.37 V).
 - **Next experiment:** add back-gate layer asymmetry u(x) (McCann 2006 single-gate rule, pre-declared before running) to the 4-band transmission and rerun the Ti chain. If still ≥ 1.3× at ≥ 3 densities, I13 stands at (c)-only and the stop/continue call is Harsh's.
 - **Environment note:** the clone is in $HOME/work. scipy and matplotlib were pip-installed in the device VM again. Each level ran in ≈ 90 s on 4 processes. No web access was needed.
+
+## 2027-01-02 (Sat) — EXECUTE — I13
+- **Mode decision:** Saturday (IST), two ideas live (I9 new, I13 running), so EXECUTE. I13 was picked as planned on 01-01: it has the most progress, and its step (back-gate layer asymmetry) was unblocked.
+- **Done:** I13 experiment 4.
+  - The u-rule was pre-declared and committed before running (`PREDECLARE-2027-01-02.md`). u(x) is McCann's single-gate Hartree u(n_g(x)), with n_g(x) = C_g(V_g − φ(x)) the local gate-induced density. It is solved numerically in the 4-band H, with ε_r 1 primary and ε_r 2 as a sensitivity.
+  - `run_blg_asym_kraft_chain.py` puts ±u/2 on the layers in the 01-01 S-matrix and reruns the Ti chain on Kraft's geometry. Nothing else changed, and nothing was refitted.
+  - Validation: the gapped-BLG band edge vs uγ1/(2√(u² + γ1²)), rel err 4.6e-15. PASS.
+- **Result:** the no-refit BLG I_c(h)/I_c(e) is 0.07–0.08 against Kraft's 0.07–0.09, **0.81–0.93× at 6/6 densities. Metric (a) is met**, and ε_r 2 also gives 6/6 (1.12–1.23×). (c) is met (RMS log 0.058 vs nulls 0.23 and 0.51). (b) is untestable on Kraft, and no kill is hit.
+  - Not marked PAPER-READY, because no novelty memo exists yet.
+- **Next experiment:** the I13 novelty memo: a targeted search for bilayer JJ theory with contact doping and gate gaps, the published Du anti-Klein work, and a cited-by pass on Kraft 2018. If it comes back clear, PAPER-READY on (a) + (c) is Harsh's call.
+- **Environment note:** the clone is in $HOME/work. scipy and matplotlib were pip-installed in the device VM again. Each sweep took ≈ 75 s on 4 processes, and the u(n) table ≈ 40 s. No web access was needed.
